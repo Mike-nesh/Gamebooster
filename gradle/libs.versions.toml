@@ -37,7 +37,7 @@ espressoCore = "3.7.0"
 # reward HTTP client are device-validated on 4.12.0, so the major upgrade is
 # deferred until instrumentation can re-certify it. Lint ignores ONLY this
 # specific version advice (see app/lint.xml); all other version checks stay on.
-okhttp = "4.12.0"
+okhttp = "5.5.1"
 conscrypt = "2.10.0"
 integrity = "1.6.0"
 androidxTestCore = "1.7.0"
