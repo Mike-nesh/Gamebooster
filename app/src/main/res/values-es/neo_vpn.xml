@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neo_vpn_refused_label">Conexiones rechazadas al instante</string>
+    <string name="neo_vpn_stat_apps">Apps bloqueadas</string>
+    <string name="neo_vpn_stat_dropped">Paquetes descartados</string>
+    <string name="neo_vpn_stat_mode">Modo visual</string>
+    <string name="neo_vpn_tier_lite">Ligero</string>
+    <string name="neo_vpn_tier_balanced">Equilibrado</string>
+    <string name="neo_vpn_tier_ultra">Ultra</string>
+    <string name="neo_vpn_device_line">%1$s · Android %2$d · %3$s GB de RAM · %4$d núcleos</string>
+    <string name="neo_vpn_oem_title">%1$s puede cerrar la VPN en segundo plano</string>
+    <string name="neo_vpn_oem_body">Permite el inicio automático y el uso de batería sin restricciones para esta app, así el cortafuegos sigue funcionando con la pantalla apagada.</string>
+    <string name="neo_vpn_oem_action">Abrir ajustes de segundo plano</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">Este ajuste requiere seleccionar Root directo.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">Comando fuera del catálogo permitido.</string>
+    <string name="detection_message_there_is_no_snapshot_for_this_recovery_8" formatted="false">No existe snapshot para esta recuperación.</string>
+    <string name="detection_message_invalid_recovery_command_10" formatted="false">Recuperación no válida.</string>
+    <string name="detection_message_the_recently_used_app_is_not_classified_as_a_visible_ga_11" formatted="false">La aplicación usada recientemente no está clasificada como juego visible para esta app.</string>
+    <string name="detection_message_no_visible_games_declare_category_game_results_depend_o_12" formatted="false">No se encontraron juegos visibles con CATEGORY_GAME. El resultado depende de la visibilidad de paquetes permitida por Android.</string>
+    <string name="detection_message_only_visible_games_that_declare_category_game_are_liste_13" formatted="false">La lista contiene únicamente juegos visibles que declaran CATEGORY_GAME.</string>
+    <string name="detection_message_current_profile_14" formatted="false">Perfil actual</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">La app solo puede consultar el perfil actual. Los perfiles de trabajo, Dual Apps, espacios privados y otros usuarios requieren permisos de sistema o administración empresarial que esta app no posee.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager no está disponible.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">No se pudo consultar la actividad.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">El sistema no devolvió eventos de uso.</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">Primer plano no confirmado: eventos ausentes, varias actividades o instancias indistinguibles.</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager no está disponible.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">No hay red activa; no puede haber conflicto de VPN.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">No se pudo leer NetworkCapabilities.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">No se detecta VPN activa en la red por defecto.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"Hay una VPN activa en la red por defecto. "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"Una VPN de terceros puede entrar en conflicto con el DNS privado, el ping y la latencia. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">No se modificará la red automáticamente; la decisión es del usuario.</string>
+    <string name="detection_message_vip_is_required_to_start_overlay_measurement_31" formatted="false">VIP requerido para iniciar la medición del overlay.</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">No se encontró una superficie del juego.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">Sin timestamps</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">Buffer incompleto</string>
+    <string name="detection_message_fps_sampling_paused_during_the_test_37" formatted="false">Lectura FPS pausada durante la prueba.</string>
+</resources>

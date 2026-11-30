@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_hybrid_debug_title">Experimental hybrid relay · debug only (local lab authorization; does not grant VIP)</string>
+    <string name="vpn_hybrid_debug_warning">UNVALIDATED. The selected app can lose Internet access, even if other apps remain connected. Choose only a nonessential ALLOW or THROTTLE app. Up to 3 minutes; never for a game or system app.</string>
+    <string name="vpn_hybrid_debug_filter">Find an eligible app</string>
+    <string name="vpn_hybrid_debug_choose">Select one ALLOW/THROTTLE app</string>
+    <string name="vpn_hybrid_debug_ack">I understand this is a single-app debug-only VPN test, not a VIP subscription; it may interrupt the app and stops within 3 minutes.</string>
+    <string name="vpn_hybrid_debug_start">Try hybrid VPN (3 minutes)</string>
+    <string name="vpn_hybrid_debug_stop">Stop experimental VPN now</string>
+    <string name="vpn_hybrid_debug_confirm_title">Start unvalidated VPN transport?</string>
+    <string name="vpn_hybrid_debug_confirm_body">Only the selected app will enter the tunnel. If the relay fails or the app loses connectivity, tap Stop or use the persistent notification. Android will also ask for VPN permission. This is not a production certification.</string>
+    <string name="vpn_hybrid_debug_running_warning">Experimental hybrid VPN is active, NOT certified for production. Stop it if the selected app loses connectivity.</string>
+</resources>

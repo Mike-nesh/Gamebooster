@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">No se pudo guardar la revocación.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">No se pudo guardar la preferencia.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">No se pudo guardar la revocación local.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">No se pudo guardar la preferencia local.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">No se pudo guardar la identidad de recompensas.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">No se pudo guardar el estado pendiente.</string>
+    <string name="storage_message_state_restored_from_the_24_hour_integrity_cache_47" formatted="false">Estado recuperado de caché de integridad (24h).</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: escritura y lectura local; no prueba el efecto anunciado</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Estado efectivo anterior no comprobado por esta operación</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Preferencia guardada en memoria local. La función anunciada no esta confirmada ni se acredita una mejora del juego.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">No se pudo comprobar la preferencia local. No se confirma ningún cambio efectivo.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">No se pudo confirmar la escritura en las preferencias locales.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">Preferencia legible con el valor solicitado</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Lectura no coincidente</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Concede el permiso \'Acceso a No molestar\' en la pantalla de Permisos.</string>
+    <string name="storage_message_older_emergency_records_await_confirmation_in_settings_72" formatted="false">Hay registros de emergencia antiguos pendientes de confirmación en Ajustes; no se sobrescriben cambios externos.</string>
+    <string name="storage_message_record_1_s_is_still_linked_to_the_pending_snapshot_73">El registro %1$s sigue vinculado al snapshot pendiente.</string>
+    <string name="storage_message_an_emergency_record_outside_the_supported_catalog_was_r_74" formatted="false">Se conserva un registro de emergencia fuera del catálogo admitido.</string>
+    <string name="storage_message_emergency_recovery_pending_authorized_restoration_could_75" formatted="false">Emergencia pendiente: no se pudo ejecutar la restauración autorizada.</string>
+    <string name="storage_message_emergency_recovery_pending_the_resulting_value_could_no_76" formatted="false">Emergencia pendiente: el valor posterior no se pudo verificar.</string>
+    <string name="storage_message_emergency_record_restored_and_verified_77" formatted="false">Registro de emergencia restaurado y verificado.</string>
+    <string name="storage_message_emergency_recovery_pending_1_s_the_record_was_retained_78">Emergencia pendiente: %1$s. Se conserva el registro.</string>
+    <string name="storage_message_do_not_disturb_restored_80" formatted="false">No molestar: restaurado correctamente.</string>
+    <string name="storage_message_do_not_disturb_expected_1_s_found_2_s_81">No molestar: esperado=%1$s, actual=%2$s.</string>
+    <string name="storage_message_private_dns_restored_1_s_82">DNS privado: restaurado correctamente (%1$s).</string>
+    <string name="storage_message_private_dns_expected_1_s_found_2_s_83">DNS privado: esperado=%1$s, actual=%2$s.</string>
+    <string name="storage_message_resolution_unverified_an_authorized_read_channel_is_req_84" formatted="false">Resolución: no verificada; falta un canal autorizado de lectura.</string>
+    <string name="storage_message_resolution_restored_1_s_85">Resolución: restaurada correctamente (%1$s).</string>
+    <string name="storage_message_resolution_override_expected_1_s_found_2_s_86">Resolución: override esperado=%1$s, actual=%2$s.</string>
+    <string name="storage_message_snapshot_1_s_87">Snapshot %1$s</string>
+    <string name="storage_message_there_was_no_snapshot_pending_restoration_88" formatted="false">No había ningún snapshot pendiente de restaurar.</string>
+    <string name="storage_message_do_not_disturb_already_matches_the_recorded_value_89" formatted="false">No molestar ya coincide con el valor registrado.</string>
+    <string name="storage_message_legacy_do_not_disturb_recovery_requires_confirmation_in_90" formatted="false">No molestar antiguo pendiente: se requiere confirmación en Ajustes para sustituir un posible cambio externo.</string>
+    <string name="storage_message_commands_pending_an_authorized_channel_is_required_91" formatted="false">Comandos pendientes: falta un canal autorizado.</string>
+    <string name="storage_message_legacy_dns_recovery_awaits_confirmation_in_settings_93" formatted="false">Recuperación DNS heredada pendiente de confirmación en Ajustes.</string>
+    <string name="storage_message_recovery_retained_the_format_is_outside_the_supported_c_94" formatted="false">Recuperacion conservada pero no ejecutada: formato fuera del catalogo cerrado de este lote.</string>
+    <string name="storage_message_recovery_failed_the_snapshot_was_retained_95" formatted="false">Fallo al ejecutar una recuperacion; el snapshot se conserva.</string>
+    <string name="storage_message_readback_mismatch_the_effective_state_is_unconfirmed_96" formatted="false">Lectura posterior no coincidente; no se afirma que el ajuste quedara sin cambios.</string>
+    <string name="storage_message_legacy_dns_pending_confirm_recovery_in_settings_or_rest_97" formatted="false">DNS antiguo pendiente: no se sobrescribe un posible cambio externo. Confirma la recuperación desde Ajustes o recupera manualmente el DNS guardado.</string>
+    <string name="storage_message_the_hosts_file_is_unreadable_in_user_space_no_local_blo_101" formatted="false">Archivo hosts no legible desde el espacio de usuario; no se detectó bloqueo local.</string>
+    <string name="storage_message_the_hosts_file_blocks_ad_domains_1_s_103">"Archivo hosts modificado con bloqueo de anuncios (%1$s). "</string>
+    <string name="storage_message_restore_the_original_hosts_file_to_claim_vip_rewards_104" formatted="false">Restaura el hosts original para reclamar recompensas VIP.</string>
+    <string name="storage_message_hosts_file_verified_no_ad_domains_are_blocked_105" formatted="false">Archivo hosts verificado sin bloqueo de dominios de anuncios.</string>
+    <string name="storage_message_skipped_during_this_check_118" formatted="false">Omitido en esta comprobación.</string>
+    <string name="storage_message_clock_discrepancy_detected_more_than_5_minutes_from_ntp_119" formatted="false">Se detectó manipulación de hora (desfase &gt; 5 min respecto a NTP).</string>
+    <string name="storage_message_the_ntp_clock_has_not_synced_yet_connect_to_the_interne_120" formatted="false">Reloj NTP aún no sincronizado (se requiere conexión a Internet para validar VIP).</string>
+    <string name="storage_message_a_debugger_or_instrumentation_is_attached_to_the_proces_121" formatted="false">Nota técnica: se detectó depurador o instrumentación adjunta al proceso.</string>
+    <string name="storage_message_app_integrity_verified_original_apk_clean_hosts_file_an_122" formatted="false">Integridad de la app verificada: APK original, hosts limpio y hora NTP confiable.</string>
+</resources>

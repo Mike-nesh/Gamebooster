@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_stage8_policy_header">Política por aplicación</string>
+    <string name="vpn_stage8_policy_explanation">BLOCK es la única función VPN activa. BYPASS y ALLOW usan la red normal; THROTTLE solo guarda una preferencia hasta verificar el proxy completo.</string>
+    <string name="vpn_stage8_hybrid_active">Túnel híbrido validado activo: BLOCK bloquea, ALLOW retransmite, THROTTLE aplica un límite por UID y BYPASS usa la red directa.</string>
+    <string name="vpn_stage8_hybrid_allow">Tráfico retransmitido por el túnel híbrido validado.</string>
+    <string name="vpn_stage8_hybrid_throttle">Límite por UID activo en el túnel híbrido validado.</string>
+    <string name="vpn_stage8_dns_active">Bloqueo DNS local activo en el túnel híbrido; no intercepta consultas cifradas DoT/DoH.</string>
+    <string name="vpn_stage8_mode_bypass">BYPASS</string>
+    <string name="vpn_stage8_mode_allow">ALLOW</string>
+    <string name="vpn_stage8_mode_throttle">THROTTLE</string>
+    <string name="vpn_stage8_mode_block">BLOCK</string>
+    <string name="vpn_stage8_mode_bypass_detail">Conexión directa; fuera de la VPN local.</string>
+    <string name="vpn_stage8_mode_allow_detail">Conexión directa por ahora. Proxy ALLOW pendiente.</string>
+    <string name="vpn_stage8_mode_throttle_detail">Velocidad guardada. El limitador aún no está activo.</string>
+    <string name="vpn_stage8_mode_block_detail">Cortafuegos local: la aplicación seleccionada no tiene acceso a Internet.</string>
+    <string name="vpn_stage8_vip_header">Pase VIP para la VPN</string>
+    <string name="vpn_stage8_vip_active" tools:ignore="PluralsCandidate">VIP activo: %1$s restantes · %2$d de %3$d anuncios hoy</string>
+    <string name="vpn_stage8_vip_inactive">VIP inactivo: necesitas un pase confirmado para iniciar la VPN.</string>
+    <string name="vpn_stage8_vip_grace">Gracia de partida: la VPN de bloqueo seguirá activa hasta finalizar la sesión de juego.</string>
+    <string name="vpn_stage8_game_active">Partida activa</string>
+    <string name="vpn_stage8_refresh_vip">Actualizar VIP</string>
+    <string name="vpn_stage8_rate_label">Límite de velocidad solicitado</string>
+    <string name="vpn_stage8_custom_rate">Bytes por segundo (1024–16777216)</string>
+    <string name="vpn_stage8_save_rate">Guardar velocidad</string>
+    <string name="vpn_stage8_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_stage8_custom">Personalizado</string>
+    <string name="vpn_stage8_dns_header">DNS local y privacidad</string>
+    <string name="vpn_stage8_dns_explanation">Guarda dominios para bloquear por DNS cuando se valide el proxy. No cambia DNS privado, no intercepta DoH/DoT ni activa un resolvedor externo.</string>
+    <string name="vpn_stage8_dns_toggle">Guardar bloqueo de dominios</string>
+    <string name="vpn_stage8_dns_domains">Dominios, uno por línea (ej. tracker.example.com)</string>
+    <string name="vpn_stage8_dns_saved_count">Dominios guardados: %1$d. Motor DNS avanzado todavía desactivado.</string>
+    <string name="vpn_stage8_dns_saved_count_active">Dominios guardados: %1$d. Filtrado DNS local activo solo para las apps incluidas en el túnel VPN.</string>
+    <string name="vpn_stage8_dns_save">Guardar preferencias DNS</string>
+    <string name="vpn_stage8_saving">Guardando…</string>
+    <string name="vpn_stage8_block_switch">Bloquear</string>
+</resources>

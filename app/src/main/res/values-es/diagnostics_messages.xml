@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_message_device_0" formatted="false">Dispositivo</string>
+    <string name="diagnostics_message_manufacturer_1_s_1">Fabricante: %1$s</string>
+    <string name="diagnostics_message_brand_1_s_2">Marca: %1$s</string>
+    <string name="diagnostics_message_model_1_s_3">Modelo: %1$s</string>
+    <string name="diagnostics_message_product_1_s_4">Producto: %1$s</string>
+    <string name="diagnostics_message_device_1_s_5">Device: %1$s</string>
+    <string name="diagnostics_message_android_1_s_api_2_s_6">Android: %1$s (API %2$s)</string>
+    <string name="diagnostics_message_abis_1_s_7">ABIs: %1$s</string>
+    <string name="diagnostics_message_runtime_8" formatted="false">Runtime</string>
+    <string name="diagnostics_message_total_ram_1_s_9">RAM total: %1$s</string>
+    <string name="diagnostics_message_available_ram_1_s_10">RAM disponible: %1$s</string>
+    <string name="diagnostics_message_low_ram_device_1_s_11">Low RAM device: %1$s</string>
+    <string name="diagnostics_message_low_memory_flag_1_s_12">Low memory flag: %1$s</string>
+    <string name="diagnostics_message_current_fps_1_s_13">FPS actuales: %1$s</string>
+    <string name="diagnostics_message_average_frame_time_1_s_ms_14">Frame time medio: %1$s ms</string>
+    <string name="diagnostics_message_maximum_frame_time_1_s_ms_15">Frame time máximo: %1$s ms</string>
+    <string name="diagnostics_message_fps_insufficient_sample_1_s_frames_16">FPS: muestra insuficiente (%1$s frames).</string>
+    <string name="diagnostics_message_fps_unmeasured_17" formatted="false">FPS: no medido.</string>
+    <string name="diagnostics_message_battery_1_s_18">Batería: %1$s %%</string>
+    <string name="diagnostics_message_battery_temperature_1_s_c_19">Temperatura batería: %1$s °C</string>
+    <string name="diagnostics_message_voltage_1_s_mv_20">Voltaje: %1$s mV</string>
+    <string name="diagnostics_message_current_1_s_a_21">Corriente: %1$s µA</string>
+    <string name="diagnostics_message_status_1_s_22">Estado: %1$s</string>
+    <string name="diagnostics_message_battery_unavailable_23" formatted="false">Batería: no disponible.</string>
+    <string name="diagnostics_message_used_ram_1_s_24">RAM usada: %1$s %%</string>
+    <string name="diagnostics_message_used_ram_bytes_1_s_25">RAM usada (bytes): %1$s</string>
+    <string name="diagnostics_message_memory_unavailable_26" formatted="false">Memoria: no disponible.</string>
+    <string name="diagnostics_message_live_snapshot_27" formatted="false">Snapshot en tiempo real</string>
+    <string name="diagnostics_message_charging_38" formatted="false">Cargando</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">Descargando</string>
+    <string name="diagnostics_message_full_40" formatted="false">Completa</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">No cargando</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">Desconocido</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">Desconocido</string>
+    <string name="diagnostics_message_unavailable_44" formatted="false">No disponible</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager no expuso modos de pantalla.</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"Pantalla: %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(máx. %1$s Hz).</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">Bloqueo de Hz detectado: %1$s</string>
+</resources>

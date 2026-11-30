@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="debug_developer_title">Activa Opciones de desarrollador</string>
+    <string name="debug_developer_description">Ve a Ajustes &gt; Acerca del teléfono y toca siete veces Número de compilación. Los nombres pueden variar según el fabricante.</string>
+    <string name="debug_wireless_title">Activa la depuración inalámbrica</string>
+    <string name="debug_wireless_description">Abre Opciones de desarrollador y activa Depuración inalámbrica (Android 11+).</string>
+    <string name="debug_pair_title">Empareja Gamebooster con ADB</string>
+    <string name="debug_pair_description">En Gamebooster, utiliza el emparejamiento ADB inalámbrico integrado y el código que muestra Android. No necesitas otra aplicación.</string>
+    <string name="debug_authorize_title">Conecta Gamebooster</string>
+    <string name="debug_authorize_description">Completa el emparejamiento en Gamebooster y verifica la conexión shell UID 2000 antes de usar diagnósticos ADB de solo lectura.</string>
+</resources>

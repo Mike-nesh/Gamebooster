@@ -1,0 +1,22 @@
+# Gamebooster :app — narrow R8 rules for AGP 9.x.
+# Avoid blanket -keep com.thapp.gamebooster.** or com.google.**.
+# Android manifest components and @Keep are handled by AGP.
+#
+# Metadata needed for Kotlin/Room/Hilt generic and annotation contracts.
+-keepattributes Signature,InnerClasses,EnclosingMethod,*Annotation*
+
+# Room generates this implementation by KSP. Room may resolve it through
+# the _Impl name across optimizer/Room versions; preserve only its runtime
+# entry constructor. The DAOs/entities are referenced directly by generated
+# adapters; Room provides its own consumer rules.
+-keep class com.thapp.gamebooster.infrastructure.persistence.GameDatabase_Impl {
+    public <init>();
+}
+
+# AIDL/Root entry points are shipped by :privileged and declared in its
+# consumer-rules.pro. No custom rules are required for GBMD: its 20-byte
+# fields/CRC are manually encoded as integers, not reflected class names.
+#
+# AdMob, UMP, Play Integrity, Hilt and Room ship library consumer rules.
+# JSON payloads for Cloudflare use explicit JSONObject string keys, not
+# reflection on obfuscatable property names.

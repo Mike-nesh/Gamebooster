@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_native_debug_toggle">Native lwIP laboratory (ALLOW/THROTTLE, uncertified)</string>
+    <string name="vpn_native_debug_warning">Experimental native test: one app, up to 3 minutes. Rate limits apply to TUN IP datagrams, not physical wire bytes. This is not production certified.</string>
+    <string name="vpn_native_mixed_debug_toggle">Mixed VPN laboratory: apply ALL saved BLOCK/ALLOW/THROTTLE policies</string>
+    <string name="vpn_native_mixed_debug_warning">WARNING: This mode captures every eligible configured app, not just the selected app. BLOCK stops traffic, THROTTLE limits it and ALLOW forwards it. It may interrupt network connectivity. Debug only, 3 minutes.</string>
+    <string name="vpn_native_mixed_debug_confirm">Start the uncertified mixed VPN laboratory? ALL eligible configured apps will be captured for BLOCK/ALLOW/THROTTLE. Applications can lose connectivity. Android VPN permission and the 3-minute limit apply. Press Cancel to keep the existing connection.</string>
+</resources>

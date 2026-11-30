@@ -1,0 +1,110 @@
+diff --git a/src/hev-socks5-session-tcp.c b/src/hev-socks5-session-tcp.c
+index 684b301..6ba6a70 100644
+--- a/src/hev-socks5-session-tcp.c
++++ b/src/hev-socks5-session-tcp.c
+@@ -115,22 +115,57 @@ tcp_splice_b (HevSocks5SessionTCP *self)
+     if (self->pcb) {
+         iovc = hev_ring_buffer_reading (self->buffer, iov);
+         if (iovc) {
+-            ssize_t s = 0;
++            size_t accepted = 0;
++            int blocked = 0;
+             int i;
+-            for (i = 0; i < iovc; i++) {
++
++            /*
++             * tcp_write() is NOT guaranteed to accept the whole ring:
++             * ERR_MEM is ordinary lwIP backpressure. Never advance the
++             * zero-copy ring unless lwIP actually retained the bytes.
++             * tcp_sent_handler() wakes the task when ACKs free capacity.
++             */
++            for (i = 0; i < iovc && !blocked && err == ERR_OK; i++) {
+                 u8_t *ptr = iov[i].iov_base;
+                 size_t len = iov[i].iov_len;
+-                s += len;
+                 while (len > 0) {
+-                    u16_t n = (len > 0xffff) ? 0xffff : len;
+-                    err |= tcp_write (self->pcb, ptr, n, 0);
++                    size_t budget = tcp_sndbuf (self->pcb);
++                    u16_t n;
++                    err_t write_err;
++
++                    if (budget == 0) {
++                        blocked = 1;
++                        break;
++                    }
++                    n = (len > budget) ? budget : len;
++                    if (n > 0xffff)
++                        n = 0xffff;
++                    write_err = tcp_write (self->pcb, ptr, n, 0);
++                    if (write_err == ERR_MEM) {
++                        blocked = 1;
++                        break;
++                    }
++                    if (write_err != ERR_OK) {
++                        err = write_err;
++                        break;
++                    }
++                    accepted += n;
+                     ptr += n;
+                     len -= n;
+                 }
+             }
+-            hev_ring_buffer_read_finish (self->buffer, s);
+-            err |= tcp_output (self->pcb);
+-            res = 1;
++
++            if (accepted > 0) {
++                err_t output_err;
++                hev_ring_buffer_read_finish (self->buffer, accepted);
++                output_err = tcp_output (self->pcb);
++                /* ERR_MEM here is recoverable; a later ACK retries. */
++                if (output_err != ERR_OK && output_err != ERR_MEM)
++                    err = output_err;
++                res = 1;
++            } else if (blocked) {
++                res = 0;
++            }
+         } else if (res < 0) {
+             tcp_shutdown (self->pcb, 0, 1);
+         }
+@@ -142,6 +177,23 @@ tcp_splice_b (HevSocks5SessionTCP *self)
+     return res;
+ }
+ 
++/*
++ * An lwIP retry tick prevents a stranded SOCKS->lwIP ring from sleeping
++ * forever when tcp_write() returns ERR_MEM or the send window stalls.
++ * A bounded 1s wakeup costs no active polling and still rechecks TCP policy
++ * in the upstream Android TUN gate. We do not wake idle sessions.
++ */
++static err_t
++tcp_poll_handler (void *arg, struct tcp_pcb *pcb)
++{
++    HevSocks5SessionTCP *self = arg;
++    if (self->pcb == pcb && self->data.task && self->buffer &&
++        hev_ring_buffer_get_use_size (self->buffer) > 0) {
++        hev_task_wakeup (self->data.task);
++    }
++    return ERR_OK;
++}
++
+ static err_t
+ tcp_recv_handler (void *arg, struct tcp_pcb *pcb, struct pbuf *p, err_t err)
+ {
+@@ -335,6 +387,7 @@ hev_socks5_session_tcp_construct (HevSocks5SessionTCP *self,
+     tcp_recv (pcb, tcp_recv_handler);
+     tcp_sent (pcb, tcp_sent_handler);
+     tcp_err (pcb, tcp_err_handler);
++    tcp_poll (pcb, tcp_poll_handler, 2);
+ 
+     self->pcb = pcb;
+     self->mutex = mutex;
+@@ -355,6 +408,7 @@ hev_socks5_session_tcp_destruct (HevObject *base)
+         tcp_recv (self->pcb, NULL);
+         tcp_sent (self->pcb, NULL);
+         tcp_err (self->pcb, NULL);
++        tcp_poll (self->pcb, NULL, 0);
+         tcp_abort (self->pcb);
+     }
+ 

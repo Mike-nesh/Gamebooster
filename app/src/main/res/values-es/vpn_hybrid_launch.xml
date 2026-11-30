@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_hybrid_launch_title">VPN híbrida TCP/UDP</string>
+    <string name="vpn_hybrid_launch_pending">Los relés, DNS y THROTTLE por aplicación están conectados en el código. La activación sigue bloqueada hasta aprobar las pruebas de protocolos y de un Android real. BLOCK sigue disponible.</string>
+    <string name="vpn_hybrid_launch_ready">El transporte híbrido cumple las validaciones configuradas. Inícialo solo con permiso VPN de Android y después de detener el túnel anterior.</string>
+    <string name="vpn_hybrid_launch_action">Iniciar VPN híbrida verificada</string>
+    <string name="vpn_hybrid_stats_flows">Conexiones reales: %1$d TCP · %2$d UDP · %3$d UID limitados</string>
+    <string name="vpn_hybrid_stats_dns">DNS: %1$d aciertos de caché · %2$d dominios bloqueados</string>
+    <string name="vpn_hybrid_stats_shaping">Bytes medidos en sockets con cuota: ↑ %1$d · ↓ %2$d</string>
+</resources>

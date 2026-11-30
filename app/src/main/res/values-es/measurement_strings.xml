@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_frame_sample_details">Prueba %1$d\n%2$.1f FPS presentados · p95 %3$.1f ms · p99 %4$.1f ms\n%5$d frames · pausa mayor %6$.1f ms · ventana %7$.1f s</string>
+</resources>

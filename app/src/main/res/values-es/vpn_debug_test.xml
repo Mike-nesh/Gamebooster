@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_debug_header">Prueba de VPN BLOCK (solo debug)</string>
+    <string name="vpn_debug_description">Bloquea Internet únicamente a una aplicación de usuario durante un máximo de 5 minutos. No requiere VIP porque es una prueba local de desarrollo; no concede acceso premium. ALLOW, THROTTLE y DNS avanzado siguen desactivados.</string>
+    <string name="vpn_debug_select_app">Elegir aplicación de prueba</string>
+    <string name="vpn_debug_no_app">Ninguna aplicación seleccionada</string>
+    <string name="vpn_debug_ack">Entiendo que la aplicación elegida se quedará sin Internet mientras dure la prueba.</string>
+    <string name="vpn_debug_start">Iniciar prueba de bloqueo</string>
+    <string name="vpn_debug_stop">Detener prueba ahora</string>
+    <string name="vpn_debug_running">Prueba activa: el servicio la cerrará automáticamente a los 5 minutos.</string>
+    <string name="vpn_debug_disclaimer">La autorización VPN de Android sigue siendo obligatoria. No pruebes con llamadas, mensajería importante o apps bancarias.</string>
+</resources>

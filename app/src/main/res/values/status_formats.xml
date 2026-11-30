@@ -1,0 +1,9 @@
+<resources>
+    <string name="emergency_missing_command">Legacy record has no command and was retained.</string>
+    <string name="emergency_legacy_change">Legacy change</string>
+    <string name="preset_unknown">Unknown preset</string>
+    <string name="outcome_not_executed">Not executed</string>
+    <string name="outcome_applied">Applied</string>
+    <string name="outcome_partial">Partially applied</string>
+    <string name="outcome_failed">Failed</string>
+</resources>

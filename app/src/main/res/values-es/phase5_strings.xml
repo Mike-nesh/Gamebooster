@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase5_ab_panel_title">Medición A/B por función</string>
+    <string name="phase5_no_verified_shell_frametime_notice" formatted="false">Sin un canal de lectura ADB Shell o Root verificado, la medición de frame time y 1% lows puede no estar disponible; se mantienen las métricas públicas de temperatura y batería.</string>
+    <string name="phase5_capture_baseline_btn">Capturar muestra base (Antes)</string>
+    <string name="phase5_baseline_summary">Base capturada · Frame time: %1$s · 1%% lows: %2$s · Temp: %3$s · Batería: %4$s</string>
+    <string name="phase5_no_benefit_badge">Sin beneficio medido</string>
+    <string name="phase5_benefit_confirmed_badge">Beneficio medido</string>
+    <string name="phase5_measure_ab_action">Comparar A/B</string>
+    <string name="phase5_propose_turn_off">Apagar función (sin beneficio medido)</string>
+    <string name="phase5_recommend_turn_off_msg">%1$s: sin beneficio medido en la prueba A/B. Te proponemos apagar esta función.</string>
+    <string name="phase5_status_benefit_confirmed">%1$s: mejora medida confirmada en la comparativa A/B.</string>
+    <string name="phase5_status_insufficient_samples">%1$s: no hay dos mediciones A/B distintas y comparables. Captura una muestra base y otra posterior; no se ha demostrado mejora ni ausencia de mejora.</string>
+    <string name="phase5_insufficient_samples_badge">Comparación A/B inconclusa</string>
+    <string name="phase5_status_baseline_ok" formatted="false">Muestra base capturada con lectura de frame time, 1% lows, temperatura y batería.</string>
+    <string name="phase5_status_turned_off">Función apagada y ajustes restaurados.</string>
+    <string name="phase5_ab_report_line">%1$s · Frame time: %2$s → %3$s · 1%% lows: %4$s → %5$s · Temp: %6$s → %7$s</string>
+</resources>

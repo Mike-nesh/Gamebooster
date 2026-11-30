@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_frame_sample_details" tools:ignore="PluralsCandidate">Sample %1$d\n%2$.1f presented FPS · p95 %3$.1f ms · p99 %4$.1f ms\n%5$d frames · longest pause %6$.1f ms · window %7$.1f s</string>
+</resources>

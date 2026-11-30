@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostic_report_header">=== INFORME DE DIAGNÓSTICO GAMEBOOSTER ===</string>
+    <string name="diagnostic_report_device">Dispositivo: %1$s</string>
+    <string name="diagnostic_report_android">Android: %1$s</string>
+    <string name="diagnostic_report_rom">ROM: %1$s</string>
+    <string name="diagnostic_report_soc">SoC: %1$s</string>
+    <string name="diagnostic_report_gpu">GPU: %1$s</string>
+    <string name="diagnostic_report_ram">RAM: %1$s</string>
+    <string name="diagnostic_report_kernel">Kernel: %1$s</string>
+    <string name="diagnostic_report_auth">Autorización: %1$s (%2$s)</string>
+    <string name="diagnostic_report_adapter">Adaptador: %1$s</string>
+    <string name="diagnostic_report_notes">== NOTAS ==</string>
+    <string name="diagnostic_report_note">- %1$s</string>
+    <string name="diagnostic_report_matrix">== MATRIZ DE COMPATIBILIDAD ==</string>
+    <string name="diagnostic_report_feature">* %1$s: %2$s (%3$s)</string>
+    <string name="diagnostic_report_subject">Diagnóstico técnico — GameBooster</string>
+    <string name="diagnostic_report_export">Exportar diagnóstico</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre principal de la app (soluciona el error de compilación) -->
+    <string name="app_name">Gamebooster</string>
+
+    <!-- Navegación -->
+
+    <!-- Pantalla de Inicio -->
+
+    <!-- Centro de Permisos -->
+
+    <!-- Permisos Individuales -->
+    <string name="permission_overlay_title">Mostrar sobre otras aplicaciones</string>
+    <string name="permission_overlay_description">Necesario únicamente para el overlay flotante de monitorización. No se solicita ni se activa durante una partida sin tu acción.</string>
+    <string name="permission_usage_access_title">Acceso al uso de aplicaciones</string>
+    <string name="permission_usage_access_description">Necesario únicamente para detectar qué juego está en primer plano. Android concede este acceso desde sus propios ajustes.</string>
+    <string name="permission_dnd_title">Acceso a No molestar</string>
+    <string name="permission_dnd_description">Necesario únicamente si eliges activar No molestar durante una sesión. La app no modifica este ajuste automáticamente.</string>
+
+    <!-- Diagnóstico y Ajustes -->
+
+    <!-- Compatibilidad -->
+
+    <!-- Acciones y Etiquetas Comunes -->
+
+    <!-- Notificaciones: Overlay Flotante -->
+    <string name="overlay_notification_title">Monitor flotante activo</string>
+    <string name="overlay_notification_text">Monitor de sesión activo. Las métricas dependen de los permisos y las fuentes disponibles.</string>
+    <string name="overlay_notification_stop">Detener</string>
+    <string name="overlay_notification_channel_name">Monitor flotante</string>
+    <string name="overlay_notification_channel_description">Notificación persistente del monitor de rendimiento.</string>
+
+    <!-- Notificaciones: Sesión de Juego -->
+    <string name="controls_activate">Activar</string>
+    <string name="controls_failed">Error</string>
+    <string name="controls_off">Desactivado</string>
+    <string name="controls_on">Activado</string>
+    <string name="controls_requirement">Requisito pendiente</string>
+    <string name="controls_working">Procesando…</string>
+    <string name="controls_unlock_vip_ad">Desbloquear VIP viendo un anuncio</string>
+</resources>

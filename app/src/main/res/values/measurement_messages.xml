@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="measurement_message_compare_two_runs_of_the_same_scene_at_the_same_brightne_0" formatted="false">Compare two runs of the same scene at the same brightness and temperature.</string>
+    <string name="measurement_message_an_active_vip_session_is_required_to_start_measuring_1" formatted="false">An active VIP session is required to start measuring.</string>
+    <string name="measurement_message_root_is_unavailable_2" formatted="false">Root is unavailable.</string>
+    <string name="measurement_message_authorize_shell_or_root_before_measuring_3" formatted="false">Connect and verify ADB Shell or authorize Root before privileged measurement.</string>
+    <string name="measurement_message_select_shell_or_root_for_game_frames_4" formatted="false">Select verified ADB Shell or authorized Root to measure game frames.</string>
+    <string name="measurement_message_grant_usage_access_before_measuring_5" formatted="false">Grant Usage Access before measuring.</string>
+    <string name="measurement_message_preparing_for_4_seconds_the_full_window_lasts_about_20_6" formatted="false">Preparing for 4 seconds. The full window lasts about 20 seconds. The overlay pauses FPS readings.</string>
+    <string name="measurement_message_no_stable_session_is_available_for_this_test_7" formatted="false">No stable session is available for this test.</string>
+    <string name="measurement_message_the_session_changed_or_ended_sample_discarded_8" formatted="false">The session changed or ended. Sample discarded.</string>
+    <string name="measurement_message_the_session_or_its_settings_changed_9" formatted="false">The session or its settings changed.</string>
+    <string name="measurement_message_could_not_query_surfaceflinger_frames_10" formatted="false">Could not query SurfaceFlinger frames.</string>
+    <string name="measurement_message_the_session_changed_during_the_reading_11" formatted="false">The session changed during the reading.</string>
+    <string name="measurement_message_no_surfaceview_surface_was_found_for_the_game_13" formatted="false">No SurfaceView surface was found for the game.</string>
+    <string name="measurement_message_no_valid_timestamps_on_the_game_surface_14" formatted="false">No valid timestamps on the game surface.</string>
+    <string name="measurement_message_initial_timestamps_are_stale_or_use_a_different_clock_m_15" formatted="false">Initial timestamps are stale or use a different clock. Measurement unavailable.</string>
+    <string name="measurement_message_the_game_left_the_foreground_sample_discarded_16" formatted="false">The game left the foreground. Sample discarded.</string>
+    <string name="measurement_message_incomplete_buffer_sample_discarded_17" formatted="false">Incomplete buffer. Sample discarded.</string>
+    <string name="measurement_message_the_session_changed_sample_discarded_18" formatted="false">The session changed. Sample discarded.</string>
+    <string name="measurement_message_invalid_measurement_window_19" formatted="false">Invalid measurement window.</string>
+    <string name="measurement_message_fps_covers_the_entire_window_including_intervals_withou_20" formatted="false">FPS covers the entire window, including intervals without a presented frame. Sampling adds load.</string>
+    <string name="measurement_message_measurement_invalidated_21" formatted="false">Measurement invalidated.</string>
+    <string name="measurement_message_measurement_unavailable_22" formatted="false">Measurement unavailable.</string>
+</resources>

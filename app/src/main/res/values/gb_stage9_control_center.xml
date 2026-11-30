@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb_stage9_control_eyebrow">GAMEBOOSTER · CONTROL CENTRAL</string>
+    <string name="gb_stage9_control_title">Tu centro de juego</string>
+    <string name="gb_stage9_control_subtitle">Optimiza por capacidad real de Android. Consulta el estado del escudo VPN, tus juegos y las funciones avanzadas sin promesas de rendimiento no verificadas.</string>
+    <string name="gb_stage9_vpn_running">Escudo activo</string>
+    <string name="gb_stage9_vpn_stopped">Escudo inactivo</string>
+    <string name="gb_stage9_vip_active">VIP activo</string>
+    <string name="gb_stage9_vip_grace">Gracia VIP activa: protección hasta que termine la partida.</string>
+    <string name="gb_stage9_vpn_modes_note">VPN: BLOCK disponible. ALLOW, THROTTLE y DNS avanzado siguen en validación.</string>
+    <string name="gb_stage9_open_vpn">VPN y políticas</string>
+    <string name="gb_stage9_open_games">Mis juegos</string>
+    <string name="gb_stage9_capabilities_title">Estado de tus herramientas</string>
+    <string name="gb_stage9_capability_vpn_title">Seguridad de red</string>
+    <string name="gb_stage9_capability_vpn_detail">Bloqueo local por aplicación con permiso Android.</string>
+    <string name="gb_stage9_capability_tools_title">Canal de ejecución</string>
+    <string name="gb_stage9_capability_tools_detail">Normal, puente ADB o Root según los permisos reales.</string>
+    <string name="gb_stage9_vip_summary">Tiempo VIP restante: %1$s</string>
+    <string name="gb_stage9_open_vip">Gestionar VIP</string>
+    <string name="gb_stage9_open_adb">Puente ADB</string>
+</resources>

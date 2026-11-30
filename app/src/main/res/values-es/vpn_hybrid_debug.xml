@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_hybrid_debug_title">Relé híbrido experimental · solo depuración (permiso local de laboratorio, sin conceder VIP)</string>
+    <string name="vpn_hybrid_debug_warning">SIN VALIDAR. La aplicación seleccionada podría perder Internet aunque las otras sigan conectadas. Elige una app no esencial configurada en ALLOW o THROTTLE, nunca un juego ni una app del sistema. Máximo 3 minutos.</string>
+    <string name="vpn_hybrid_debug_filter">Buscar aplicación elegible</string>
+    <string name="vpn_hybrid_debug_choose">Seleccionar una app ALLOW/THROTTLE</string>
+    <string name="vpn_hybrid_debug_ack">Comprendo que es una prueba VPN solo en debug, no un pase VIP; puede interrumpir la app elegida y finaliza en un máximo de 3 minutos.</string>
+    <string name="vpn_hybrid_debug_start">Probar VPN híbrida (3 minutos)</string>
+    <string name="vpn_hybrid_debug_stop">Detener VPN experimental ahora</string>
+    <string name="vpn_hybrid_debug_confirm_title">¿Iniciar un transporte VPN sin validar?</string>
+    <string name="vpn_hybrid_debug_confirm_body">Solo la aplicación elegida entrará en el túnel. Si falla el relé o pierde conexión, pulsa Detener o usa la notificación permanente. Android también solicitará permiso VPN. No constituye una certificación de producción.</string>
+    <string name="vpn_hybrid_debug_running_warning">VPN híbrida experimental activa, NO certificada para producción. Detenla si la app elegida pierde conexión.</string>
+</resources>

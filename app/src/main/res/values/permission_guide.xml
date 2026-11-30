@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="debug_developer_title">Enable Developer options</string>
+    <string name="debug_developer_description">Open Settings &gt; About phone and tap Build number seven times. Menu names may vary on your phone.</string>
+    <string name="debug_wireless_title">Enable wireless debugging</string>
+    <string name="debug_wireless_description">Find Developer options in Settings and enable Wireless debugging (Android 11+).</string>
+    <string name="debug_pair_title">Pair Gamebooster ADB</string>
+    <string name="debug_pair_description">In Gamebooster, use the built-in wireless ADB pairing screen and the code provided by Android. No third-party pairing app is required.</string>
+    <string name="debug_authorize_title">Connect Gamebooster</string>
+    <string name="debug_authorize_description">Complete pairing in Gamebooster and confirm the verified shell UID 2000 connection before enabling read-only ADB diagnostics.</string>
+</resources>

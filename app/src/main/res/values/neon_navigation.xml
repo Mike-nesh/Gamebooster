@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Home</string>
+    <string name="neon_nav_games">Games</string>
+    <string name="neon_nav_tools">Tools</string>
+    <string name="neon_nav_rewards">Rewards</string>
+    <string name="neon_nav_profile">Profile</string>
+</resources>

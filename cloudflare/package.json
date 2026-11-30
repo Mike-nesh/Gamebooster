@@ -1,0 +1,14 @@
+{
+  "name": "gamebooster-rewards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "deploy": "wrangler deploy",
+    "keys": "node scripts/generate-keys.mjs",
+    "db:local": "wrangler d1 migrations apply gamebooster-vip --local",
+    "db:remote": "wrangler d1 migrations apply gamebooster-vip --remote"
+  },
+  "devDependencies": { "wrangler": "^4.36.0" },
+  "engines": { "node": ">=22" }
+}

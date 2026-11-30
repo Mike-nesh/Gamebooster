@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Only portable user preferences are backed up; trust/recovery data stays on this device. -->
+    <include domain="file" path="game_profiles.v1" />
+    <include domain="sharedpref" path="gb_manual_hidden_games.xml" />
+</full-backup-content>

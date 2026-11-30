@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase5_ab_panel_title">Per-feature A/B measurement</string>
+    <string name="phase5_no_verified_shell_frametime_notice" formatted="false">Without a verified ADB Shell or Root read channel, frame-time and 1% lows measurements may be unavailable; public temperature and battery metrics remain.</string>
+    <string name="phase5_capture_baseline_btn">Capture baseline sample (Before)</string>
+    <string name="phase5_baseline_summary">Baseline · Frame time: %1$s · 1%% lows: %2$s · Temp: %3$s · Battery: %4$s</string>
+    <string name="phase5_no_benefit_badge">No measured benefit</string>
+    <string name="phase5_benefit_confirmed_badge">Measured benefit</string>
+    <string name="phase5_measure_ab_action">Compare A/B</string>
+    <string name="phase5_propose_turn_off">Turn off feature (no measured benefit)</string>
+    <string name="phase5_recommend_turn_off_msg">%1$s: no measured benefit in A/B test. We recommend turning off this feature.</string>
+    <string name="phase5_status_benefit_confirmed">%1$s: measured benefit confirmed in A/B comparison.</string>
+    <string name="phase5_status_insufficient_samples">%1$s: insufficient distinct A/B measurements. Capture a baseline and a later sample; no benefit or lack of benefit has been established.</string>
+    <string name="phase5_insufficient_samples_badge">Inconclusive A/B measurement</string>
+    <string name="phase5_status_baseline_ok" formatted="false">Baseline sample captured with frame time, 1% lows, temperature, and battery readings.</string>
+    <string name="phase5_status_turned_off">Feature turned off and settings restored.</string>
+    <string name="phase5_ab_report_line">%1$s · Frame time: %2$s → %3$s · 1%% lows: %4$s → %5$s · Temp: %6$s → %7$s</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_block_scope_not_supported">BLOCK no disponible para apps del sistema, UID compartidos o identidades sin verificar. Los otros modos solo guardan configuración.</string>
+    <string name="vpn_clear_all_blocks">Quitar todos los bloqueos guardados (incluso apps ocultas)</string>
+    <string name="vpn_clear_all_confirm_title">¿Quitar todos los bloqueos?</string>
+    <string name="vpn_clear_all_confirm_body">Se quitarán todas las reglas BLOCK, incluso de apps que Android ya no muestra. Si la VPN BLOCK está activa, se detendrá. Las otras políticas seguirán guardadas.</string>
+    <string name="vpn_clear_all_confirm_action">Quitar bloqueos</string>
+    <string name="vpn_clear_all_cancel">Cancelar</string>
+</resources>

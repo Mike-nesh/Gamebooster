@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_native_debug_toggle">Laboratorio lwIP nativo (ALLOW/THROTTLE, sin certificar)</string>
+    <string name="vpn_native_debug_warning">Prueba nativa experimental: una app y hasta 3 minutos. Las cuotas cuentan paquetes IP del TUN, no bytes reales de la red física. Aún no está certificada para producción.</string>
+    <string name="vpn_native_mixed_debug_toggle">Laboratorio VPN mixto: aplicar TODAS las reglas guardadas BLOCK/ALLOW/THROTTLE</string>
+    <string name="vpn_native_mixed_debug_warning">ATENCIÓN: este modo captura todas las aplicaciones configuradas y elegibles, no solo la seleccionada. BLOCK bloquea, THROTTLE limita y ALLOW permite. Puede interrumpir Internet. Solo Debug, 3 minutos.</string>
+    <string name="vpn_native_mixed_debug_confirm">¿Iniciar el laboratorio VPN mixto sin certificar? Se capturarán TODAS las aplicaciones configuradas y elegibles para BLOCK/ALLOW/THROTTLE. Pueden perder conexión. Se requiere permiso VPN y se detendrá tras 3 minutos. Cancela para mantener la conexión actual.</string>
+</resources>

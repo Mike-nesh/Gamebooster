@@ -1,0 +1,766 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ComplexCondition:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$fps == null || fps &lt;= 0f || fps.isNaN() || fps.isInfinite()</ID>
+    <ID>ComplexCondition:AdbPairingNotificationController.kt$AdbPairingNotificationController$port != null &amp;&amp; port in 1024..65535 &amp;&amp; (current !is AdbNotificationPairingState.Ready || current.port != port)</ID>
+    <ID>ComplexCondition:AdbShellBridgeRegistry.kt$AdbShellBridgeRegistry$callerUid != Process.SHELL_UID || binder == null || !validToken || generation != expectedGeneration || SystemClock.elapsedRealtime() &gt; expiresAt || !binder.isBinderAlive</ID>
+    <ID>ComplexCondition:AdbShellBridgeRegistry.kt$AdbShellBridgeRegistry$runCatching { typed.protocolVersion == PROTOCOL &amp;&amp; typed.serverUid == Process.SHELL_UID &amp;&amp; typed.sessionGeneration == generation &amp;&amp; typed.ping(generation) }.getOrDefault(false).not()</ID>
+    <ID>ComplexCondition:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator$!requested || bootstrapping || AdbShellBridgeRegistry.service.value != null || !hasVipOrActiveGrace()</ID>
+    <ID>ComplexCondition:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator$isActive &amp;&amp; requested &amp;&amp; AdbShellBridgeRegistry.service.value == null &amp;&amp; retryAttempt &lt; MAX_BOOTSTRAP_RETRIES</ID>
+    <ID>ComplexCondition:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$port == null || port !in 1024..65535 || sixDigitCode.size != 6 || sixDigitCode.any { !it.isDigit() }</ID>
+    <ID>ComplexCondition:AdpfHintSessionAdapter.kt$AdpfHintSessionAdapter$Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.S || threadIds.isEmpty() || threadIds.any { it &lt;= 0 } || targetNanos &lt;= 0L</ID>
+    <ID>ComplexCondition:AuthorizationManager.kt$AuthorizationManager$preferred == AuthorizationChannelPolicy.PreferredChannel.AUTO &amp;&amp; wasAutoRootAuthorized &amp;&amp; probeRoot &amp;&amp; !resolution.rootReady</ID>
+    <ID>ComplexCondition:BoostViewModel.kt$BoostViewModel$!isWorking &amp;&amp; reportGeneration &gt;= 0 &amp;&amp; (reportGeneration != coordinator.generation.value || reportRevision != tuning.revision.value)</ID>
+    <ID>ComplexCondition:BreakReminderEngine.kt$BreakReminderEngine$ticket != timerEpoch || !sessionActive || sessionKey != key || !notificationsAllowed()</ID>
+    <ID>ComplexCondition:DhizukuSuspendedAdapter.kt$DhizukuSuspendedAdapter$!isPolicyOwner() || admin.packageName != context.packageName || packages.isEmpty() || packages.any { it.isBlank() || it == context.packageName }</ID>
+    <ID>ComplexCondition:DisplayFrameRateAdapter.kt$DisplayFrameRateAdapter$Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.R || !framesPerSecond.isFinite() || framesPerSecond &lt; 0f || framesPerSecond &gt; 360f || !surface.isValid</ID>
+    <ID>ComplexCondition:DnsPacketGateway.kt$DnsPacketGateway$resolverFlow.destinationPort != DNS_PORT || outstanding == null || rules.denies(outstanding.name) || !DnsWireCodec.matchesReply(outstanding, packet, 0, payloadBytes)</ID>
+    <ID>ComplexCondition:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$!caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET) || !caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED) || !caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN) || caps.hasTransport(NetworkCapabilities.TRANSPORT_VPN)</ID>
+    <ID>ComplexCondition:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$(debugNativeRequested &amp;&amp; (!BuildConfig.DEBUG || debugExperimentPackage == null)) || (debugNativeMixedRequested &amp;&amp; !debugNativeRequested) || (debugDisposableLabRequested &amp;&amp; (!BuildConfig.DEBUG || !debugNativeMixedRequested || debugExperimentPackage != "com.thapp.gamebooster.vpnprobe"))</ID>
+    <ID>ComplexCondition:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$debugNativeRequested &amp;&amp; ((!debugNativeMixedRequested &amp;&amp; (scope.capturedPackages != setOf(debugExperimentPackage) || scope.blockedPackages.isNotEmpty())) || (debugNativeMixedRequested &amp;&amp; debugExperimentPackage !in scope.capturedPackages))</ID>
+    <ID>ComplexCondition:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$!isReady() || !verifier.isScopeStillCurrent(scope.revision) || epoch.snapshot().generation != networkEpoch.generation || !instance.isOperational()</ID>
+    <ID>ComplexCondition:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$!isReady() || !verifier.isScopeStillCurrent(scope.revision) || epoch.snapshot().generation != networkEpoch.generation || instance.counters().running != true || reader.snapshot().running != true</ID>
+    <ID>ComplexCondition:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$closed.get() || !isReady() || !instance.start() || epoch.snapshot().generation != networkEpoch.generation</ID>
+    <ID>ComplexCondition:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$network != null &amp;&amp; state.validated &amp;&amp; state.effectiveTunMtu != null &amp;&amp; state.effectiveTunMtu in 1280..configuredMtu</ID>
+    <ID>ComplexCondition:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$!active.get() || closed.get() || length !in 20..mtu || packet.limit() &lt; length || !authorizedTransport()</ID>
+    <ID>ComplexCondition:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$!BuildConfig.DEBUG || !sessions.isSessionIdle() || isTemporary(this) || VpnService.prepare(this) != null</ID>
+    <ID>ComplexCondition:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$!com.thapp.gamebooster.core.net.AppNetRule.isValidPackage(target) || target == packageName || neverOptimize.isExempt(target) || profiles.allProfiles().any { it.packageName == target }</ID>
+    <ID>ComplexCondition:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$(debugNativeRequested &amp;&amp; (!experiment || !BuildConfig.DEBUG)) || (debugNativeMixedRequested &amp;&amp; !debugNativeRequested) || (debugDisposableLabRequested &amp;&amp; (!BuildConfig.DEBUG || !debugNativeMixedRequested || debugExperimentPackage != "com.thapp.gamebooster.vpnprobe"))</ID>
+    <ID>ComplexCondition:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.Q || if (experiment) { !BuildConfig.DEBUG || !HybridDebugAuthorization.isValidFor( debugExperimentPackage ?: "") || !com.thapp.gamebooster.core.net.AppNetRule.isValidPackage( debugExperimentPackage ?: "") || debugExperimentPackage == packageName || neverOptimize.isExempt(debugExperimentPackage) || profiles.allProfiles().any { it.packageName == debugExperimentPackage } } else { !BuildConfig.VPN_HYBRID_PROTOCOL_VALIDATED || !BuildConfig.VPN_HYBRID_DEVICE_VALIDATED }</ID>
+    <ID>ComplexCondition:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$isTemporary(this) || !sessions.isSessionIdle() || VpnService.prepare(this) != null || !accessGranted || anotherVpnIsActive()</ID>
+    <ID>ComplexCondition:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$vpnInterface != null || hybridSession != null || hybridLaunch?.isActive == true || debugTestRunning</ID>
+    <ID>ComplexCondition:PrivilegedExecutor.kt$PrivilegedExecutor$rootResult.isSuccess || (rootResult.failureReason == null &amp;&amp; !rootResult.timedOut) || command.isMutation || command.requiresRoot || !RootCatalogWhitelist.canRead(command) || authorizationStateProvider.preferredChannel() != AuthorizationChannelPolicy.PreferredChannel.AUTO || adbPairing.pairingState.value !is AdbPairingState.Connected</ID>
+    <ID>ComplexCondition:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$!isReady() || port !in MIN_TCP_PORT..MAX_TCP_PORT || address.isAnyLocalAddress || address.isMulticastAddress || address.isLinkLocalAddress</ID>
+    <ID>ComplexCondition:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$isReady() &amp;&amp; !socket.isClosed &amp;&amp; !client.isClosed &amp;&amp; System.currentTimeMillis() - opened &lt; MAX_UDP_FLOW_MS</ID>
+    <ID>ComplexCondition:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$length !in MIN_UDP_HEADER_BYTES..MAX_TCP_UDP_PAYLOAD || data[0] != 0.toByte() || data[1] != 0.toByte() || data[2] != 0.toByte()</ID>
+    <ID>ComplexCondition:ProtectedTcpRelay.kt$ProtectedTcpRelay$!active.get() || closed.get() || length !in MIN_IPV4_TCP_PACKET_BYTES..mtu || length &gt; buffer.limit()</ID>
+    <ID>ComplexCondition:ProtectedTcpRelay.kt$ProtectedTcpRelay$!flow.channel.isConnected || flow.machine.pending != null || flow.serverDataHeld || flow.sawRemoteEof</ID>
+    <ID>ComplexCondition:ProtectedTcpRelay.kt$ProtectedTcpRelay$!flow.serverDataHeld &amp;&amp; !flow.sawRemoteEof &amp;&amp; flow.machine.pending == null &amp;&amp; flow.machine.advertisedClientWindow &gt; 0 &amp;&amp; quotaAvailable(flow, UidBandwidthLimiter.Direction.DOWNLOAD) &amp;&amp; (flow.machine.phase == TcpFlowMachine.Phase.ESTABLISHED || flow.machine.phase == TcpFlowMachine.Phase.CLIENT_HALF_CLOSED)</ID>
+    <ID>ComplexCondition:ProtectedTcpRelay.kt$ProtectedTcpRelay$(view.flags and TcpPacketCodec.SYN) == 0 || (view.flags and (TcpPacketCodec.ACK or TcpPacketCodec.FIN or TcpPacketCodec.RST)) != 0 || view.payloadLength != 0 || flows.size &gt;= MAX_FLOWS</ID>
+    <ID>ComplexCondition:ProtectedTcpRelay.kt$ProtectedTcpRelay$flow.qos is FlowQosClass.Limited &amp;&amp; flow.advertisedWindow == 0 &amp;&amp; flow.acceptedClientBytes == 0 &amp;&amp; (flow.machine.phase == TcpFlowMachine.Phase.ESTABLISHED || flow.machine.phase == TcpFlowMachine.Phase.CLIENT_HALF_CLOSED) &amp;&amp; clientWindow(flow) &gt; 0 &amp;&amp; nowNano - flow.lastWindowUpdateNanos &gt;= WINDOW_UPDATE_INTERVAL_NANOS</ID>
+    <ID>ComplexCondition:ProtectedTcpRelay.kt$ProtectedTcpRelay$k.version == packet.version &amp;&amp; k.sourceHigh == packet.sourceHigh &amp;&amp; k.sourceLow == packet.sourceLow &amp;&amp; k.destinationHigh == packet.destinationHigh &amp;&amp; k.destinationLow == packet.destinationLow &amp;&amp; k.sourcePort == packet.sourcePort &amp;&amp; k.destinationPort == packet.destinationPort</ID>
+    <ID>ComplexCondition:ProtectedUdpRelay.kt$ProtectedUdpRelay$!running.get() || closed.get() || length !in 28..mtu || length &gt; packet.limit()</ID>
+    <ID>ComplexCondition:SessionDeviceQueries.kt$name.isSuccess &amp;&amp; temp.isSuccess &amp;&amp; milli != null &amp;&amp; milli in MIN_VALID_MILLIDEGREES..MAX_VALID_MILLIDEGREES</ID>
+    <ID>ComplexCondition:ThrottleBudgetPlanner.kt$ThrottleBudgetPlanner$!readiness.canForwardNetworkTraffic || candidate.mutationRevision != rules.currentMutationRevision() || candidate.capturedPackages != exactEstablishedAllowlist || candidate.capturedPackages.isEmpty() || candidate.bytesPerSecondByUid.size != candidate.capturedPackages.size || candidate.bytesPerSecondByUid.size &gt; MAX_CANDIDATES</ID>
+    <ID>ComplexCondition:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$!fullTransportReady || installed.get() != null || scope.repositoryMutationRevision != policyRepository.currentMutationRevision() || scope.revision != scope.admission.revision || scope.capturedPackages.isEmpty() || scope.capturedPackages != actualVpnAllowedPackages || scope.throttleRatesByUid.size &gt; UidBandwidthLimiter.MAX_UIDS</ID>
+    <ID>ComplexCondition:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$!fullTransportReady || scope.throttleRatesByUid.isNotEmpty() || scope.blockedPackages.isNotEmpty() || scope.repositoryMutationRevision != policyRepository.currentMutationRevision() || scope.revision != scope.admission.revision || scope.capturedPackages.isEmpty() || scope.capturedPackages != actualVpnAllowedPackages</ID>
+    <ID>ComplexCondition:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$captured.isEmpty() || (singleDebugPackage != null &amp;&amp; captured != setOf(singleDebugPackage)) || (exactDebugPackages != null &amp;&amp; captured != exactDebugPackages) || mutationBefore != policyRepository.currentMutationRevision()</ID>
+    <ID>ComplexCondition:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$rule.policy != AppNetPolicy.ALLOW &amp;&amp; (rule.policy != AppNetPolicy.BLOCK || !includeBlock) &amp;&amp; (rule.policy != AppNetPolicy.THROTTLE || !includeThrottle)</ID>
+    <ID>ComplexCondition:VpnViewModel.kt$VpnViewModel$!BuildConfig.DEBUG || !currentState.hybridDebugAcknowledged || !eligible || (currentState.hybridDebugNativeRequested &amp;&amp; android.os.Build.VERSION.SDK_INT &lt; android.os.Build.VERSION_CODES.R) || (currentState.hybridDebugNativeMixedRequested &amp;&amp; !currentState.hybridDebugNativeRequested) || currentState.vpnActive || currentState.isGameSessionActive || android.os.Build.VERSION.SDK_INT &lt; android.os.Build.VERSION_CODES.Q || NetBlockerVpnService.isTemporary(context)</ID>
+    <ID>ComplexCondition:VpnViewModel.kt$VpnViewModel$!BuildConfig.DEBUG || android.os.Build.VERSION.SDK_INT &lt; android.os.Build.VERSION_CODES.Q || (currentState.hybridDebugNativeRequested &amp;&amp; android.os.Build.VERSION.SDK_INT &lt; android.os.Build.VERSION_CODES.R) || (currentState.hybridDebugNativeMixedRequested &amp;&amp; !currentState.hybridDebugNativeRequested) || !currentState.hybridDebugAcknowledged || currentState.isGameSessionActive || currentState.vpnActive || NetBlockerVpnService.isTemporary(context) || VpnService.prepare(context) != null</ID>
+    <ID>ComplexCondition:VpnViewModel.kt$VpnViewModel$!currentState.debugAcknowledged || currentState.vpnActive || currentState.isGameSessionActive || NetBlockerVpnService.isTemporary(context) || VpnService.prepare(context) != null</ID>
+    <ID>ComplexCondition:VpnViewModel.kt$VpnViewModel$!currentState.hybridCertified || android.os.Build.VERSION.SDK_INT &lt; android.os.Build.VERSION_CODES.Q || VpnService.prepare(context) != null || !vip.refreshFromMemoryClock().isUnlocked || currentState.vpnActive || NetBlockerVpnService.isTemporary(context)</ID>
+    <ID>ComplexCondition:VpnViewModel.kt$VpnViewModel$currentState.allApps.none { it.packageName == target &amp;&amp; it.blockEligible &amp;&amp; (it.policy == AppNetPolicy.ALLOW || it.policy == AppNetPolicy.THROTTLE) }</ID>
+    <ID>ComplexCondition:VpnViewModel.kt$VpnViewModel$vpnActive &amp;&amp; forwardingAvailable &amp;&amp; enabled &amp;&amp; suffixes.isNotEmpty()</ID>
+    <ID>CyclomaticComplexMethod:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$fun decide(inputs: AdaptiveInputs, nowMillis: Long): AdaptiveDecision</ID>
+    <ID>CyclomaticComplexMethod:AdbPairingNotificationController.kt$AdbPairingNotificationController$private fun makeNotification(): Notification</ID>
+    <ID>CyclomaticComplexMethod:AdbPairingNotificationService.kt$AdbPairingNotificationService$override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int</ID>
+    <ID>CyclomaticComplexMethod:AdbShellBridgeRegistry.kt$AdbShellBridgeRegistry$@Synchronized fun register(callerUid: Int, token: String?, generation: Long, binder: IBinder?): Boolean</ID>
+    <ID>CyclomaticComplexMethod:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator$private fun scheduleRecovery()</ID>
+    <ID>CyclomaticComplexMethod:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator$private suspend fun reconcileSessionAndVip()</ID>
+    <ID>CyclomaticComplexMethod:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator$suspend fun applyGamePerformanceMode(packageName: String): Boolean</ID>
+    <ID>CyclomaticComplexMethod:AdbWirelessScreen.kt$@Composable @Suppress("FunctionNaming") fun AdbWirelessRoute( viewModel: AdbWirelessSetupViewModel = hiltViewModel(), )</ID>
+    <ID>CyclomaticComplexMethod:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$fun connect(portText: String)</ID>
+    <ID>CyclomaticComplexMethod:AdsManager.kt$AdsManager$suspend fun watchAdAndGrantVip( temporarilyPausePrivateDnsIfNeeded: Boolean = false, activity: Activity? = null, customAdUnitId: String = activeAdUnitId, ): ClaimVipFromAdResult</ID>
+    <ID>CyclomaticComplexMethod:AudioEngine.kt$AudioEngine$fun readSnapshot(): AudioLatencySnapshot</ID>
+    <ID>CyclomaticComplexMethod:AuthorizationManager.kt$AuthorizationManager$suspend fun refresh(probeRoot: Boolean = true): AuthorizationState</ID>
+    <ID>CyclomaticComplexMethod:BoostActionCatalog.kt$BoostActionCatalog$fun allActions(resolve: (CatalogTextKey) -&gt; String): List&lt;CatalogActionItem&gt;</ID>
+    <ID>CyclomaticComplexMethod:BoostActionDispatcher.kt$BoostActionDispatcher$suspend fun dispatch(actionNumber: Int, targetPackage: String, value: String? = null, manualConfirmed: Boolean = false): OperationReport</ID>
+    <ID>CyclomaticComplexMethod:BoostIntentHandling.kt$internal fun BoostViewModel.handleBoostIntent(intent: BoostContract.Intent)</ID>
+    <ID>CyclomaticComplexMethod:BoostMeasurementPanels.kt$internal fun androidx.compose.foundation.lazy.grid.LazyGridScope.boostMeasurementPanels( state: BoostContract.State, onIntent: (BoostContract.Intent) -&gt; Unit, hasGame: Boolean, canMeasure: Boolean, onOpenDiagnostics: () -&gt; Unit, )</ID>
+    <ID>CyclomaticComplexMethod:BoostScreen.kt$@Composable @Suppress("FunctionNaming") fun BoostScreen( state: BoostContract.State, onIntent: (BoostContract.Intent) -&gt; Unit, onOpenGames: () -&gt; Unit = {}, onOpenVpn: () -&gt; Unit = {}, onOpenProfiles: () -&gt; Unit = {}, onOpenPermissions: () -&gt; Unit = {}, onOpenVip: () -&gt; Unit = {}, onOpenDiagnostics: () -&gt; Unit = {}, onOpenSettings: () -&gt; Unit = {}, onOpenAdbWireless: () -&gt; Unit = {}, monitoring: Boolean = false, )</ID>
+    <ID>CyclomaticComplexMethod:BoosterGlyph.kt$@Composable @Suppress("FunctionNaming") fun GlyphIcon(glyph: BoosterGlyph, modifier: Modifier = Modifier, tint: Color = BoosterCyan)</ID>
+    <ID>CyclomaticComplexMethod:BreakReminderEngine.kt$BreakReminderEngine$private fun reschedule()</ID>
+    <ID>CyclomaticComplexMethod:CatalogAvailability.kt$internal fun CatalogActionItem.availableForSelection(state: BoostContract.State): Boolean</ID>
+    <ID>CyclomaticComplexMethod:CatalogNormalActions.kt$CatalogNormalActions$private suspend fun overlay(number: Int, value: String): OperationReport</ID>
+    <ID>CyclomaticComplexMethod:CatalogNormalActions.kt$CatalogNormalActions$suspend fun execute(number: Int, pkg: String, value: String? = null): OperationReport</ID>
+    <ID>CyclomaticComplexMethod:CatalogPresets.kt$CatalogPresets$fun configure(profile: GameProfile, choice: String, maximumHz: Int, thermalStatus: Int?, unknownPreset: ( ) -&gt; String): GameProfile</ID>
+    <ID>CyclomaticComplexMethod:CompatibilityFormatter.kt$CompatibilityFormatter$fun featureName(featureId: FeatureId): String</ID>
+    <ID>CyclomaticComplexMethod:ConnectionOwnerResolver.kt$ConnectionOwnerResolver$private fun resolveLegacyProcNet(flow: NetFlowKey): Int?</ID>
+    <ID>CyclomaticComplexMethod:FeatureMatrix.kt$FeatureMatrix$fun buildMatrix( baseFeatures: Map&lt;FeatureId, FeatureAvailability&gt;, authorizationState: AuthorizationState, displayCapabilities: DisplayCapabilities, kernelNodes: KernelNodesStatus, kernelLocks: KernelLockStatus, ): Map&lt;FeatureId, FeatureAvailability&gt;</ID>
+    <ID>CyclomaticComplexMethod:FunctionRow.kt$@Composable @Suppress("FunctionNaming") fun FunctionRow( item: CatalogActionItem, report: OperationReport?, isWorking: Boolean, onExecute: (String?, Boolean) -&gt; Unit, modifier: Modifier = Modifier, vipUnlocked: Boolean = true, onLockedClick: () -&gt; Unit = {}, enabled: Boolean = true, activeMode: AuthorizationMode = AuthorizationMode.NORMAL, rootReady: Boolean = false, shellReady: Boolean = false, supportedRefreshRates: List&lt;Int&gt; = emptyList(), onEvaluateAb: () -&gt; Unit = {}, onTurnOff: () -&gt; Unit = {}, working: Boolean = false, onResolveRequirement: () -&gt; Unit = {}, )</ID>
+    <ID>CyclomaticComplexMethod:GameFrameSampler.kt$GameFrameSampler$@Synchronized fun start(pkg: String)</ID>
+    <ID>CyclomaticComplexMethod:GameLibraryLoading.kt$@android.annotation.SuppressLint("QueryPermissionsNeeded") internal fun GamesViewModel.loadGames()</ID>
+    <ID>CyclomaticComplexMethod:GameSessionExtras.kt$GameSessionExtras$suspend fun prepareForGame(gamePackage: String): List&lt;String&gt;</ID>
+    <ID>CyclomaticComplexMethod:GameSessionExtras.kt$GameSessionExtras$suspend fun restore()</ID>
+    <ID>CyclomaticComplexMethod:GameSessionService.kt$GameSessionService$override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int</ID>
+    <ID>CyclomaticComplexMethod:GameSurfaceMonitor.kt$GameSurfaceMonitor$@Synchronized fun start(consumer: String = "overlay")</ID>
+    <ID>CyclomaticComplexMethod:GpuDetector.kt$GpuDetector$private fun queryOpenGlRenderer(): String?</ID>
+    <ID>CyclomaticComplexMethod:HybridTunPacketReader.kt$HybridTunPacketReader$private fun readLoop()</ID>
+    <ID>CyclomaticComplexMethod:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$suspend fun establishAndStart( service: VpnService, createBuilder: () -&gt; VpnService.Builder, sessionLabel: String, configuredMtu: Int, expectedIpv4Address: String, expectedIpv6Address: String, readiness: () -&gt; VpnTransportReadiness, onFatal: (IOException) -&gt; Unit, debugExperimentPackage: String? = null, debugNativeRequested: Boolean = false, debugNativeMixedRequested: Boolean = false, debugDisposableLabRequested: Boolean = false, ): Result</ID>
+    <ID>CyclomaticComplexMethod:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$suspend fun start(): Boolean</ID>
+    <ID>CyclomaticComplexMethod:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$@Synchronized fun start(): Boolean</ID>
+    <ID>CyclomaticComplexMethod:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$fun offerTunPacket(packet: ByteBuffer, length: Int): Boolean</ID>
+    <ID>CyclomaticComplexMethod:LegacyEmergencyRecovery.kt$LegacyEmergencyRecovery$suspend fun restore(allowLegacySettings: Boolean, activeSnapshotId: String?): String</ID>
+    <ID>CyclomaticComplexMethod:LocalProcessReader.kt$LocalProcessReader$fun executeLocalCommand(command: LocalQuery, timeoutMillis: Long = 3000L): ShellOutput</ID>
+    <ID>CyclomaticComplexMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int</ID>
+    <ID>CyclomaticComplexMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun buildNotification(count: Int): Notification</ID>
+    <ID>CyclomaticComplexMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun runSink( inputDescriptor: ParcelFileDescriptor, outputDescriptor: ParcelFileDescriptor, myGeneration: Int, )</ID>
+    <ID>CyclomaticComplexMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun startHybridTunnel( debugExperimentPackage: String? = null, debugNativeRequested: Boolean = false, debugNativeMixedRequested: Boolean = false, debugDisposableLabRequested: Boolean = false, ): Int</ID>
+    <ID>CyclomaticComplexMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun startTunnel( blockedPackages: Set&lt;String&gt;, debugMode: Boolean = false, )</ID>
+    <ID>CyclomaticComplexMethod:MainActivity.kt$@Composable @Suppress("FunctionNaming") private fun BoosterAppShell(navController: NavHostController)</ID>
+    <ID>CyclomaticComplexMethod:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun drainDownloads()</ID>
+    <ID>CyclomaticComplexMethod:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun drainUploads()</ID>
+    <ID>CyclomaticComplexMethod:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun readFromTun()</ID>
+    <ID>CyclomaticComplexMethod:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun readNativeReplies()</ID>
+    <ID>CyclomaticComplexMethod:NeoDevice.kt$DeviceProfile.Companion$internal fun detectBrand(): OemBrand</ID>
+    <ID>CyclomaticComplexMethod:NetworkBackendProbe.kt$NetworkBackendProbe$suspend fun detect(authorization: AuthorizationState): NetworkBackendStatus</ID>
+    <ID>CyclomaticComplexMethod:OperationCompatibilityGate.kt$OperationCompatibilityGate$suspend fun deny( number: Int, pkg: String, value: String?, selected: AuthorizationMode, ): OperationReport?</ID>
+    <ID>CyclomaticComplexMethod:PermissionsScreen.kt$@Composable @Suppress("FunctionNaming") private fun RootAuthorizationCard( viewModel: RootAuthorizationViewModel = hiltViewModel(), )</ID>
+    <ID>CyclomaticComplexMethod:PlatformCapabilityDetector.kt$PlatformCapabilityDetector$suspend fun detect(auth: AuthorizationState): PlatformInspection</ID>
+    <ID>CyclomaticComplexMethod:PrivilegedExecutor.kt$PrivilegedExecutor$suspend fun execute( commandId: SystemCommand, timeoutMillis: Long = DEFAULT_TIMEOUT_MILLIS, ): CommandResult</ID>
+    <ID>CyclomaticComplexMethod:ProfileAtomicFileStore.kt$ProfileAtomicFileStore$private fun replaceSafely(temporary: File, parent: File)</ID>
+    <ID>CyclomaticComplexMethod:ProfilesIntentHandling.kt$internal fun ProfilesViewModel.handleIntent(intent: ProfilesContract.Intent)</ID>
+    <ID>CyclomaticComplexMethod:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun handlePeer(client: Socket)</ID>
+    <ID>CyclomaticComplexMethod:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun udpAssociate( client: Socket, input: DataInputStream, output: DataOutputStream, requestedAddress: InetAddress, requestedPort: Int, )</ID>
+    <ID>CyclomaticComplexMethod:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun udpForwardOverTcp( client: Socket, input: DataInputStream, output: DataOutputStream, requestedAddress: InetAddress, requestedPort: Int, )</ID>
+    <ID>CyclomaticComplexMethod:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun createFlow( selector: Selector, flows: MutableMap&lt;TcpPacketCodec.FlowKey, Flow&gt;, packet: TcpPacketCodec.View, id: TcpPacketCodec.FlowKey, random: SecureRandom, )</ID>
+    <ID>CyclomaticComplexMethod:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun drainIncoming( selector: Selector, flows: MutableMap&lt;TcpPacketCodec.FlowKey, Flow&gt;, view: TcpPacketCodec.View, reply: ByteBuffer, empty: ByteBuffer, random: SecureRandom, )</ID>
+    <ID>CyclomaticComplexMethod:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun runSelector(openedSelector: Selector)</ID>
+    <ID>CyclomaticComplexMethod:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun drainQueue( opened: Selector, flows: MutableMap&lt;UdpPacketCodec.FlowKey, Flow&gt;, view: UdpPacketCodec.View, lookup: UdpPacketCodec.FlowKey, dnsPayload: ByteBuffer, localReply: ByteBuffer, )</ID>
+    <ID>CyclomaticComplexMethod:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun eventLoop(opened: Selector)</ID>
+    <ID>CyclomaticComplexMethod:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun readReplies( flow: Flow, inbound: ByteBuffer, reply: ByteBuffer, )</ID>
+    <ID>CyclomaticComplexMethod:RestoreVerifier.kt$RestoreVerifier$suspend fun verify( expected: SystemSnapshot, shellRunner: ShellRunner?, ): RestoreVerificationReport</ID>
+    <ID>CyclomaticComplexMethod:RewardedAdController.kt$RewardedAdController$suspend fun showRewardedAd( activity: Activity? = foregroundActivityRef?.get(), targetAdUnitId: String = adUnitId, prepareReward: suspend () -&gt; RewardTicket?, onPresentationClosed: suspend () -&gt; Unit, beforePresent: suspend () -&gt; Unit, onUserEarnedReward: suspend () -&gt; Unit, ): RewardedAdOutcome</ID>
+    <ID>CyclomaticComplexMethod:RollbackJournalStringCodec.kt$RollbackJournalStringCodec$private fun decodeText(text: String): String</ID>
+    <ID>CyclomaticComplexMethod:RootSessionController.kt$RootSessionController$private suspend fun applyOperation(operation: OperationId?, value: String?, pkg: String)</ID>
+    <ID>CyclomaticComplexMethod:SessionAdaptiveControl.kt$@android.annotation.SuppressLint("UseKtx") internal suspend fun SessionTuningEngine.advanceAdaptive()</ID>
+    <ID>CyclomaticComplexMethod:SessionApplication.kt$@android.annotation.SuppressLint("UseKtx") internal suspend fun SessionTuningEngine.applyRequestedOperation(number: Int, pkg: String, value: String? = null, manualConfirmed: Boolean = false): OperationReport</ID>
+    <ID>CyclomaticComplexMethod:SessionControls.kt$@Composable @Suppress("FunctionNaming") internal fun SessionControls( state: BoostContract.State, onIntent: (BoostContract.Intent) -&gt; Unit, onGames: () -&gt; Unit, onProfiles: () -&gt; Unit, onPermissions: () -&gt; Unit, onVip: () -&gt; Unit, onOpenAdbWireless: () -&gt; Unit, )</ID>
+    <ID>CyclomaticComplexMethod:SessionCoordinator.kt$SessionCoordinator$suspend fun &lt;T&gt; runSession(pkg: String, label: String, block: suspend () -&gt; T): T</ID>
+    <ID>CyclomaticComplexMethod:SessionOperationRouting.kt$internal suspend fun SessionTuningEngine.dispatchOperation(number: Int, pkg: String, value: String?): TuningOutcome</ID>
+    <ID>CyclomaticComplexMethod:SessionProfiles.kt$internal suspend fun SessionTuningEngine.applySavedProfile(pkg: String, force: Boolean = false): List&lt;OperationReport&gt;</ID>
+    <ID>CyclomaticComplexMethod:SessionRuntimeObserver.kt$SessionRuntimeObserver$suspend fun inspect(generation: Long)</ID>
+    <ID>CyclomaticComplexMethod:SignatureVerifier.kt$SignatureVerifier$private fun evaluateSignature(): SignatureVerificationResult</ID>
+    <ID>CyclomaticComplexMethod:SnapshotManager.kt$SnapshotManager$suspend fun restoreActiveSnapshot( shellRunner: ShellRunner?, allowLegacyDns: Boolean = false, allowLegacyDnd: Boolean = false, ): SnapshotRestoreOutcome</ID>
+    <ID>CyclomaticComplexMethod:TamperGuard.kt$TamperGuard$suspend fun evaluate( syncClockIfNeeded: Boolean = true, checkHosts: Boolean = true, forceRefresh: Boolean = false, ): AppTamperReport</ID>
+    <ID>CyclomaticComplexMethod:TemporaryDnsForAds.kt$TemporaryDnsForAds$suspend fun pausePrivateDnsTemporarily(): Boolean</ID>
+    <ID>CyclomaticComplexMethod:ThrottleBudgetPlanner.kt$ThrottleBudgetPlanner$suspend fun prepareCandidate(): Candidate?</ID>
+    <ID>CyclomaticComplexMethod:TunReplyQueue.kt$TunReplyQueue$private fun writeLoop()</ID>
+    <ID>CyclomaticComplexMethod:TuningTransaction.kt$TuningTransaction$suspend fun apply(changes: List&lt;Pair&lt;String, String&gt;&gt;, boot: Int): TuningOutcome</ID>
+    <ID>CyclomaticComplexMethod:TuningTransaction.kt$TuningTransaction$suspend fun restore(boot: Int, keys: Set&lt;String&gt;? = null): TuningOutcome</ID>
+    <ID>CyclomaticComplexMethod:UsageStatsReader.kt$UsageStatsReader$@Synchronized fun readForegroundPackage( nowMillis: Long = System.currentTimeMillis(), lookbackMillis: Long = DEFAULT_LOOKBACK_MILLIS, ): ForegroundAppResult</ID>
+    <ID>CyclomaticComplexMethod:VipManager.kt$VipManager$fun refreshFromMemoryClock(): VipState</ID>
+    <ID>CyclomaticComplexMethod:VipManager.kt$VipManager$suspend fun preflightCheckBeforeAd(): VipGrantEvaluation</ID>
+    <ID>CyclomaticComplexMethod:VipScreen.kt$@Composable @Suppress("FunctionNaming") fun VipScreen( state: VipContract.State, onIntent: (VipContract.Intent) -&gt; Unit, modifier: Modifier = Modifier, )</ID>
+    <ID>CyclomaticComplexMethod:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$private fun authorize( version: Int, sourceHigh: Long, sourceLow: Long, destinationHigh: Long, destinationLow: Long, sourcePort: Int, destinationPort: Int, protocol: Int, transportReady: Boolean, expectedRevision: Long, ): FlowQosClass</ID>
+    <ID>CyclomaticComplexMethod:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$private suspend fun prepareScope( includeThrottle: Boolean, includeBlock: Boolean, singleDebugPackage: String? = null, exactDebugPackages: Set&lt;String&gt;? = null, ): Scope?</ID>
+    <ID>CyclomaticComplexMethod:VpnHybridPanels.kt$@Composable @Suppress("FunctionNaming") internal fun VpnAppPolicyControls( app: VpnAppItem, state: VpnContract.State, onIntent: (VpnContract.Intent) -&gt; Unit, )</ID>
+    <ID>CyclomaticComplexMethod:VpnHybridPanels.kt$@Composable @Suppress("FunctionNaming") private fun VpnHybridDebugPanel( state: VpnContract.State, onIntent: (VpnContract.Intent) -&gt; Unit, )</ID>
+    <ID>CyclomaticComplexMethod:VpnScreen.kt$@Composable @Suppress("FunctionNaming") fun VpnScreen(state: VpnContract.State, onIntent: (VpnContract.Intent) -&gt; Unit)</ID>
+    <ID>CyclomaticComplexMethod:VpnViewModel.kt$VpnViewModel$override fun onIntent(intent: VpnContract.Intent)</ID>
+    <ID>CyclomaticComplexMethod:VpnViewModel.kt$VpnViewModel$private fun requestHybridDebugVpn()</ID>
+    <ID>CyclomaticComplexMethod:VpnViewModel.kt$VpnViewModel$private fun startHybridDebugInternal()</ID>
+    <ID>EmptyElseBlock:FrameProbeGate.kt$FrameProbeGate$if (measurementActive) return null</ID>
+    <ID>EmptyElseBlock:TransactionFixtures.kt$TransactionJournal$if (fail) error("disk full")</ID>
+    <ID>InstanceOfCheckForException:PrivilegedExecutor.kt$PrivilegedExecutor$error is SecurityException</ID>
+    <ID>InstanceOfCheckForException:TuningTransaction.kt$TuningTransaction$error is CancellationException</ID>
+    <ID>LargeClass:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService : VpnService</ID>
+    <ID>LargeClass:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway : Closeable</ID>
+    <ID>LargeClass:ProtectedTcpRelay.kt$ProtectedTcpRelay : Closeable</ID>
+    <ID>LargeClass:VpnViewModel.kt$VpnViewModel : MviViewModel</ID>
+    <ID>LongMethod:AdbPairingNotificationController.kt$AdbPairingNotificationController$private fun makeNotification(): Notification</ID>
+    <ID>LongMethod:AdbPairingNotificationService.kt$AdbPairingNotificationService$override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int</ID>
+    <ID>LongMethod:AdbWirelessScreen.kt$@Composable @Suppress("FunctionNaming") fun AdbWirelessRoute( viewModel: AdbWirelessSetupViewModel = hiltViewModel(), )</ID>
+    <ID>LongMethod:AdbWirelessSetupPanel.kt$@Composable @Suppress("FunctionNaming") fun AdbWirelessSetupPanel(viewModel: AdbWirelessSetupViewModel = hiltViewModel())</ID>
+    <ID>LongMethod:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$fun connect(portText: String)</ID>
+    <ID>LongMethod:AdsManager.kt$AdsManager$suspend fun watchAdAndGrantVip( temporarilyPausePrivateDnsIfNeeded: Boolean = false, activity: Activity? = null, customAdUnitId: String = activeAdUnitId, ): ClaimVipFromAdResult</ID>
+    <ID>LongMethod:AppNavGraph.kt$@Composable @Suppress("FunctionNaming") fun AppNavGraph( navController: NavHostController, modifier: Modifier = Modifier, )</ID>
+    <ID>LongMethod:AudioEngine.kt$AudioEngine$fun readSnapshot(): AudioLatencySnapshot</ID>
+    <ID>LongMethod:BoostActionDispatcher.kt$BoostActionDispatcher$suspend fun dispatch(actionNumber: Int, targetPackage: String, value: String? = null, manualConfirmed: Boolean = false): OperationReport</ID>
+    <ID>LongMethod:BoostEngine.kt$BoostEngine$fun evaluateProfile( profile: GameProfile, createdAtMillis: Long = System.currentTimeMillis(), ): BoostReport</ID>
+    <ID>LongMethod:BoostIntentHandling.kt$internal fun BoostViewModel.handleBoostIntent(intent: BoostContract.Intent)</ID>
+    <ID>LongMethod:BoostMeasurementPanels.kt$internal fun androidx.compose.foundation.lazy.grid.LazyGridScope.boostMeasurementPanels( state: BoostContract.State, onIntent: (BoostContract.Intent) -&gt; Unit, hasGame: Boolean, canMeasure: Boolean, onOpenDiagnostics: () -&gt; Unit, )</ID>
+    <ID>LongMethod:BoostScreen.kt$@Composable @Suppress("FunctionNaming") fun BoostScreen( state: BoostContract.State, onIntent: (BoostContract.Intent) -&gt; Unit, onOpenGames: () -&gt; Unit = {}, onOpenVpn: () -&gt; Unit = {}, onOpenProfiles: () -&gt; Unit = {}, onOpenPermissions: () -&gt; Unit = {}, onOpenVip: () -&gt; Unit = {}, onOpenDiagnostics: () -&gt; Unit = {}, onOpenSettings: () -&gt; Unit = {}, onOpenAdbWireless: () -&gt; Unit = {}, monitoring: Boolean = false, )</ID>
+    <ID>LongMethod:CatalogNormalActions.kt$CatalogNormalActions$suspend fun execute(number: Int, pkg: String, value: String? = null): OperationReport</ID>
+    <ID>LongMethod:CompatibilityReportExporter.kt$CompatibilityReportExporter$fun formatAsPlainText(report: CompatibilityReport): String</ID>
+    <ID>LongMethod:DiagnosticsScreen.kt$@Composable @Suppress("FunctionNaming") private fun SuccessContent(uiState: DiagnosticsUiState.Success, onRetry: () -&gt; Unit)</ID>
+    <ID>LongMethod:FeatureMatrix.kt$FeatureMatrix$fun buildMatrix( baseFeatures: Map&lt;FeatureId, FeatureAvailability&gt;, authorizationState: AuthorizationState, displayCapabilities: DisplayCapabilities, kernelNodes: KernelNodesStatus, kernelLocks: KernelLockStatus, ): Map&lt;FeatureId, FeatureAvailability&gt;</ID>
+    <ID>LongMethod:FunctionRow.kt$@Composable @Suppress("FunctionNaming") fun FunctionRow( item: CatalogActionItem, report: OperationReport?, isWorking: Boolean, onExecute: (String?, Boolean) -&gt; Unit, modifier: Modifier = Modifier, vipUnlocked: Boolean = true, onLockedClick: () -&gt; Unit = {}, enabled: Boolean = true, activeMode: AuthorizationMode = AuthorizationMode.NORMAL, rootReady: Boolean = false, shellReady: Boolean = false, supportedRefreshRates: List&lt;Int&gt; = emptyList(), onEvaluateAb: () -&gt; Unit = {}, onTurnOff: () -&gt; Unit = {}, working: Boolean = false, onResolveRequirement: () -&gt; Unit = {}, )</ID>
+    <ID>LongMethod:GameBoosterControlCenter.kt$@Composable @Suppress("FunctionNaming") internal fun GameBoosterControlCenter( state: BoostContract.State, onOpenVpn: () -&gt; Unit, onOpenGames: () -&gt; Unit, onOpenVip: () -&gt; Unit, onOpenAdbWireless: () -&gt; Unit, )</ID>
+    <ID>LongMethod:GameFrameSampler.kt$GameFrameSampler$@Synchronized fun start(pkg: String)</ID>
+    <ID>LongMethod:GameLibraryLoading.kt$@android.annotation.SuppressLint("QueryPermissionsNeeded") internal fun GamesViewModel.loadGames()</ID>
+    <ID>LongMethod:GameSessionExtras.kt$GameSessionExtras$suspend fun prepareForGame(gamePackage: String): List&lt;String&gt;</ID>
+    <ID>LongMethod:GameSessionService.kt$GameSessionService$override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int</ID>
+    <ID>LongMethod:GameSurfaceMonitor.kt$GameSurfaceMonitor$@Synchronized fun start(consumer: String = "overlay")</ID>
+    <ID>LongMethod:GamesScreen.kt$@Composable @Suppress("FunctionNaming") fun GamesScreen( state: GamesContract.State, onIntent: (GamesContract.Intent) -&gt; Unit, onOpenBoostForPackage: (String) -&gt; Unit, onOpenProfiles: () -&gt; Unit, modifier: Modifier = Modifier, )</ID>
+    <ID>LongMethod:GamesScreenParts.kt$@Composable @Suppress("FunctionNaming") internal fun AddGameDialog(state: GamesContract.State, onIntent: (GamesContract.Intent) -&gt; Unit)</ID>
+    <ID>LongMethod:GpuDetector.kt$GpuDetector$private fun queryOpenGlRenderer(): String?</ID>
+    <ID>LongMethod:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$suspend fun establishAndStart( service: VpnService, createBuilder: () -&gt; VpnService.Builder, sessionLabel: String, configuredMtu: Int, expectedIpv4Address: String, expectedIpv6Address: String, readiness: () -&gt; VpnTransportReadiness, onFatal: (IOException) -&gt; Unit, debugExperimentPackage: String? = null, debugNativeRequested: Boolean = false, debugNativeMixedRequested: Boolean = false, debugDisposableLabRequested: Boolean = false, ): Result</ID>
+    <ID>LongMethod:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$suspend fun start(): Boolean</ID>
+    <ID>LongMethod:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$@Synchronized fun start(): Boolean</ID>
+    <ID>LongMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int</ID>
+    <ID>LongMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun runSink( inputDescriptor: ParcelFileDescriptor, outputDescriptor: ParcelFileDescriptor, myGeneration: Int, )</ID>
+    <ID>LongMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun startHybridTunnel( debugExperimentPackage: String? = null, debugNativeRequested: Boolean = false, debugNativeMixedRequested: Boolean = false, debugDisposableLabRequested: Boolean = false, ): Int</ID>
+    <ID>LongMethod:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun startTunnel( blockedPackages: Set&lt;String&gt;, debugMode: Boolean = false, )</ID>
+    <ID>LongMethod:MainActivity.kt$@Composable @Suppress("FunctionNaming") private fun BoosterAppShell(navController: NavHostController)</ID>
+    <ID>LongMethod:MasterDaemonPanel.kt$@Composable @Suppress("FunctionNaming") fun MasterDaemonPanel( viewModel: MasterDaemonDiagnosticsViewModel = hiltViewModel(), )</ID>
+    <ID>LongMethod:PermissionsScreen.kt$@Composable @Suppress("FunctionNaming") private fun AssistiveControlsCard(onOpenSystemSettings: (PermissionId) -&gt; Unit)</ID>
+    <ID>LongMethod:PermissionsScreen.kt$@Composable @Suppress("FunctionNaming") private fun RootAuthorizationCard( viewModel: RootAuthorizationViewModel = hiltViewModel(), )</ID>
+    <ID>LongMethod:ProfileGraphicsOptions.kt$internal fun androidx.compose.foundation.lazy.grid.LazyGridScope.profileGraphics( profile: GameProfile, onIntent: (ProfilesContract.Intent) -&gt; Unit, )</ID>
+    <ID>LongMethod:ProfilesIntentHandling.kt$internal fun ProfilesViewModel.handleIntent(intent: ProfilesContract.Intent)</ID>
+    <ID>LongMethod:ProfilesScreen.kt$@Composable @Suppress("FunctionNaming") fun ProfilesScreen( state: ProfilesContract.State, onIntent: (ProfilesContract.Intent) -&gt; Unit, onNavigateToBoost: () -&gt; Unit, modifier: Modifier = Modifier, )</ID>
+    <ID>LongMethod:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun udpAssociate( client: Socket, input: DataInputStream, output: DataOutputStream, requestedAddress: InetAddress, requestedPort: Int, )</ID>
+    <ID>LongMethod:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun udpForwardOverTcp( client: Socket, input: DataInputStream, output: DataOutputStream, requestedAddress: InetAddress, requestedPort: Int, )</ID>
+    <ID>LongMethod:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun createFlow( selector: Selector, flows: MutableMap&lt;TcpPacketCodec.FlowKey, Flow&gt;, packet: TcpPacketCodec.View, id: TcpPacketCodec.FlowKey, random: SecureRandom, )</ID>
+    <ID>LongMethod:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun drainIncoming( selector: Selector, flows: MutableMap&lt;TcpPacketCodec.FlowKey, Flow&gt;, view: TcpPacketCodec.View, reply: ByteBuffer, empty: ByteBuffer, random: SecureRandom, )</ID>
+    <ID>LongMethod:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun runSelector(openedSelector: Selector)</ID>
+    <ID>LongMethod:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun drainQueue( opened: Selector, flows: MutableMap&lt;UdpPacketCodec.FlowKey, Flow&gt;, view: UdpPacketCodec.View, lookup: UdpPacketCodec.FlowKey, dnsPayload: ByteBuffer, localReply: ByteBuffer, )</ID>
+    <ID>LongMethod:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun eventLoop(opened: Selector)</ID>
+    <ID>LongMethod:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun readReplies( flow: Flow, inbound: ByteBuffer, reply: ByteBuffer, )</ID>
+    <ID>LongMethod:RestoreVerifier.kt$RestoreVerifier$suspend fun verify( expected: SystemSnapshot, shellRunner: ShellRunner?, ): RestoreVerificationReport</ID>
+    <ID>LongMethod:RewardedAdController.kt$RewardedAdController$suspend fun showRewardedAd( activity: Activity? = foregroundActivityRef?.get(), targetAdUnitId: String = adUnitId, prepareReward: suspend () -&gt; RewardTicket?, onPresentationClosed: suspend () -&gt; Unit, beforePresent: suspend () -&gt; Unit, onUserEarnedReward: suspend () -&gt; Unit, ): RewardedAdOutcome</ID>
+    <ID>LongMethod:SessionApplication.kt$@android.annotation.SuppressLint("UseKtx") internal suspend fun SessionTuningEngine.applyRequestedOperation(number: Int, pkg: String, value: String? = null, manualConfirmed: Boolean = false): OperationReport</ID>
+    <ID>LongMethod:SessionControls.kt$@Composable @Suppress("FunctionNaming") internal fun SessionControls( state: BoostContract.State, onIntent: (BoostContract.Intent) -&gt; Unit, onGames: () -&gt; Unit, onProfiles: () -&gt; Unit, onPermissions: () -&gt; Unit, onVip: () -&gt; Unit, onOpenAdbWireless: () -&gt; Unit, )</ID>
+    <ID>LongMethod:SessionOperationRouting.kt$internal suspend fun SessionTuningEngine.dispatchOperation(number: Int, pkg: String, value: String?): TuningOutcome</ID>
+    <ID>LongMethod:SessionRuntimeObserver.kt$SessionRuntimeObserver$suspend fun inspect(generation: Long)</ID>
+    <ID>LongMethod:SignatureVerifier.kt$SignatureVerifier$private fun evaluateSignature(): SignatureVerificationResult</ID>
+    <ID>LongMethod:SnapshotManager.kt$SnapshotManager$suspend fun restoreActiveSnapshot( shellRunner: ShellRunner?, allowLegacyDns: Boolean = false, allowLegacyDnd: Boolean = false, ): SnapshotRestoreOutcome</ID>
+    <ID>LongMethod:TamperGuard.kt$TamperGuard$suspend fun evaluate( syncClockIfNeeded: Boolean = true, checkHosts: Boolean = true, forceRefresh: Boolean = false, ): AppTamperReport</ID>
+    <ID>LongMethod:ThermalZoneReader.kt$ThermalZoneReader$suspend fun readZones(runner: ShellRunner?): ThermalZoneReport</ID>
+    <ID>LongMethod:TuningTransaction.kt$TuningTransaction$suspend fun restore(boot: Int, keys: Set&lt;String&gt;? = null): TuningOutcome</ID>
+    <ID>LongMethod:UsageStatsReader.kt$UsageStatsReader$@Synchronized fun readForegroundPackage( nowMillis: Long = System.currentTimeMillis(), lookbackMillis: Long = DEFAULT_LOOKBACK_MILLIS, ): ForegroundAppResult</ID>
+    <ID>LongMethod:VipPersistenceTest.kt$VipPersistenceTest$@Test fun debugRewardPersistsAcrossVipManagerRestarts()</ID>
+    <ID>LongMethod:VipScreen.kt$@Composable @Suppress("FunctionNaming") fun VipScreen( state: VipContract.State, onIntent: (VipContract.Intent) -&gt; Unit, modifier: Modifier = Modifier, )</ID>
+    <ID>LongMethod:VpnDebugTestPanel.kt$@Composable @Suppress("FunctionNaming") internal fun VpnDebugTestPanel( state: VpnContract.State, onIntent: (VpnContract.Intent) -&gt; Unit, )</ID>
+    <ID>LongMethod:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$private suspend fun prepareScope( includeThrottle: Boolean, includeBlock: Boolean, singleDebugPackage: String? = null, exactDebugPackages: Set&lt;String&gt;? = null, ): Scope?</ID>
+    <ID>LongMethod:VpnHybridPanels.kt$@Composable @Suppress("FunctionNaming") internal fun VpnAppPolicyControls( app: VpnAppItem, state: VpnContract.State, onIntent: (VpnContract.Intent) -&gt; Unit, )</ID>
+    <ID>LongMethod:VpnHybridPanels.kt$@Composable @Suppress("FunctionNaming") internal fun VpnDnsSettings( state: VpnContract.State, onIntent: (VpnContract.Intent) -&gt; Unit, )</ID>
+    <ID>LongMethod:VpnHybridPanels.kt$@Composable @Suppress("FunctionNaming") private fun VpnHybridDebugPanel( state: VpnContract.State, onIntent: (VpnContract.Intent) -&gt; Unit, )</ID>
+    <ID>LongMethod:VpnScreen.kt$@Composable @Suppress("FunctionNaming") fun VpnScreen(state: VpnContract.State, onIntent: (VpnContract.Intent) -&gt; Unit)</ID>
+    <ID>LongMethod:VpnViewModel.kt$VpnViewModel$override fun onIntent(intent: VpnContract.Intent)</ID>
+    <ID>LongMethod:WorkspaceSettingsScreen.kt$@Composable @Suppress("FunctionNaming") fun WorkspaceSettingsScreen( uiState: ToolsUiState, onIntent: (ToolsIntent) -&gt; Unit, )</ID>
+    <ID>LongParameterList:AdaptiveSessionPolicy.kt$AdaptiveSessionPolicy$( mode: String, pkg: String, current: Int, thermal: Int?, sample: Reading?, now: Long, )</ID>
+    <ID>LongParameterList:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator$( @param:ApplicationContext private val context: Context, private val pairing: RemoteInputPairingService, private val discovery: AdbMdnsDiscoveryManager, private val bootstrapper: AdbShellBootstrapper, private val vip: VipManager, private val sessions: GameSessionManager, private val applicationScope: CoroutineScope, )</ID>
+    <ID>LongParameterList:AdsManager.kt$AdsManager$( @param:dagger.hilt.android.qualifiers.ApplicationContext private val context: android.content.Context, private val consentManager: ConsentManager, private val rewardedAdController: RewardedAdController, private val resources: BackgroundWorkGate, private val vipManager: VipManager, private val adsNetworkDetector: AdsNetworkDetector, private val gameSessionManager: GameSessionGate, )</ID>
+    <ID>LongParameterList:BoostScreen.kt$( onOpenGames: () -&gt; Unit = {}, onOpenVpn: () -&gt; Unit = {}, onOpenProfiles: () -&gt; Unit = {}, onOpenPermissions: () -&gt; Unit = {}, onOpenVip: () -&gt; Unit = {}, onOpenDiagnostics: () -&gt; Unit = {}, onOpenSettings: () -&gt; Unit = {}, onOpenAdbWireless: () -&gt; Unit = {}, monitoring: Boolean = false, viewModel: BoostViewModel = hiltViewModel(), )</ID>
+    <ID>LongParameterList:BoostScreen.kt$( state: BoostContract.State, onIntent: (BoostContract.Intent) -&gt; Unit, onOpenGames: () -&gt; Unit = {}, onOpenVpn: () -&gt; Unit = {}, onOpenProfiles: () -&gt; Unit = {}, onOpenPermissions: () -&gt; Unit = {}, onOpenVip: () -&gt; Unit = {}, onOpenDiagnostics: () -&gt; Unit = {}, onOpenSettings: () -&gt; Unit = {}, onOpenAdbWireless: () -&gt; Unit = {}, monitoring: Boolean = false, )</ID>
+    <ID>LongParameterList:BoostViewModel.kt$BoostViewModel$( @ApplicationContext internal val context: Context, internal val coordinator: SessionCoordinator, internal val tuning: SessionTuningEngine, internal val actions: BoostActionDispatcher, internal val authorization: AuthorizationInteractor, internal val vip: VipManager, internal val monitor: SystemMonitor, internal val usage: UsageStatsReader, internal val frames: GameFrameSampler, internal val abEngine: AbMeasurementEngine, internal val gameExtras: GameSessionExtras, )</ID>
+    <ID>LongParameterList:BreakReminderSettingsCard.kt$( intervalInput: String, configuredMinutes: Int, notificationsEnabled: Boolean, saving: Boolean, deliveryStatus: String, validInput: Boolean, onInputChange: (String) -&gt; Unit, onApply: () -&gt; Unit, onDisable: () -&gt; Unit, onOpenNotifications: () -&gt; Unit, )</ID>
+    <ID>LongParameterList:CompatibilityEngine.kt$CompatibilityEngine$( @ApplicationContext private val context: Context, private val deviceProfileCollector: DeviceProfileCollector, private val authorizationStateProvider: AuthorizationStatusReader, private val oemAdapterFactory: OemAdapterFactory, private val displayCapabilityDetector: DisplayCapabilityDetector, private val kernelNodeDetector: KernelNodeDetector, private val kernelLockDetector: KernelLockDetector, private val featureMatrix: FeatureMatrix, private val networkBackendProbe: com.thapp.gamebooster.compat.detector.NetworkBackendProbe, private val platformDetector: com.thapp.gamebooster.compat.detector.PlatformCapabilityDetector, )</ID>
+    <ID>LongParameterList:ConfirmDialog.kt$( title: String, message: String, confirmLabel: String, dismissLabel: String, onConfirm: () -&gt; Unit, onDismiss: () -&gt; Unit, )</ID>
+    <ID>LongParameterList:FunctionRow.kt$( item: CatalogActionItem, report: OperationReport?, isWorking: Boolean, onExecute: (String?, Boolean) -&gt; Unit, modifier: Modifier = Modifier, vipUnlocked: Boolean = true, onLockedClick: () -&gt; Unit = {}, enabled: Boolean = true, activeMode: AuthorizationMode = AuthorizationMode.NORMAL, rootReady: Boolean = false, shellReady: Boolean = false, supportedRefreshRates: List&lt;Int&gt; = emptyList(), onEvaluateAb: () -&gt; Unit = {}, onTurnOff: () -&gt; Unit = {}, working: Boolean = false, onResolveRequirement: () -&gt; Unit = {}, )</ID>
+    <ID>LongParameterList:GameFrameSampler.kt$GameFrameSampler$( @param:dagger.hilt.android.qualifiers.ApplicationContext private val context: android.content.Context, private val scope: CoroutineScope, private val tuning: SessionTuningEngine, private val root: RootEngine, private val adb: AdbLocalTransport, private val adbPairing: RemoteInputPairingService, private val usage: UsageStatsReader, private val vip: VipManager, private val probes: FrameProbeGate, private val coordinator: SessionCoordinator, private val sessions: GameSessionManager, )</ID>
+    <ID>LongParameterList:GameSurfaceMonitor.kt$GameSurfaceMonitor$( @ApplicationContext private val context: Context, private val scope: CoroutineScope, private val sessions: GameSessionManager, private val tuning: SessionTuningEngine, private val root: RootEngine, private val adb: AdbLocalTransport, private val pairing: RemoteInputPairingService, private val usage: UsageStatsReader, private val vip: VipManager, private val probes: FrameProbeGate, )</ID>
+    <ID>LongParameterList:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$( service: VpnService, createBuilder: () -&gt; VpnService.Builder, sessionLabel: String, configuredMtu: Int, expectedIpv4Address: String, expectedIpv6Address: String, readiness: () -&gt; VpnTransportReadiness, onFatal: (IOException) -&gt; Unit, debugExperimentPackage: String? = null, debugNativeRequested: Boolean = false, debugNativeMixedRequested: Boolean = false, debugDisposableLabRequested: Boolean = false, )</ID>
+    <ID>LongParameterList:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$( private val service: VpnService, private val tun: ParcelFileDescriptor, private val configuredMtu: Int, expectedIpv4Address: ByteArray, expectedIpv6Address: ByteArray, private val appliedPackages: Set&lt;String&gt;, private val scope: VpnForwardingPolicyVerifier.Scope, private val verifier: VpnForwardingPolicyVerifier, private val dnsRules: DnsDomainRules, private val dnsPolicyUpdates: Flow&lt;DnsDomainRules&gt;, private val readiness: () -&gt; VpnTransportReadiness, private val onFatal: (IOException) -&gt; Unit, private val debugExperiment: Boolean = false, private val debugNativeRequested: Boolean = false, private val debugNativeMixedRequested: Boolean = false, )</ID>
+    <ID>LongParameterList:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$( private val tun: ParcelFileDescriptor, private val mtu: Int, private val configuredAllowedPackages: Set&lt;String&gt;, private val scope: VpnForwardingPolicyVerifier.Scope, private val verifier: VpnForwardingPolicyVerifier, private val dnsGateway: DnsPacketGateway, private val underlayMtu: UnderlayMtuEpoch, private val readiness: () -&gt; VpnTransportReadiness = { VpnTransportReadiness() }, private val debugExperiment: Boolean = false, // No arbitrary protect-only callback: every socket must be both // excluded from VPN recursion AND bound to the validated underlay. private val socketBinder: VerifiedUnderlaySocketBinder, private val sourceGuard: VpnTunSourceGuard, // The verifier, never a caller-supplied callback, classifies each // packet's OS-confirmed UID. THROTTLE requires an installed bucket. private val rateLimiter: UidBandwidthLimiter = UidBandwidthLimiter(), private val fatalError: (IOException) -&gt; Unit = {}, )</ID>
+    <ID>LongParameterList:LegacyRollbackRecordDecoder.kt$LegacyRollbackRecordDecoder$( pending: Boolean, label: String?, restoreCommand: String?, recordedAt: String?, fallbackLabel: () -&gt; String, missingCommandMessage: () -&gt; String, )</ID>
+    <ID>LongParameterList:MoreScreen.kt$( onVip: () -&gt; Unit, onPermissions: () -&gt; Unit, onProfiles: () -&gt; Unit, onPreferences: () -&gt; Unit, onDiagnostics: () -&gt; Unit, onAdbWireless: () -&gt; Unit = {}, )</ID>
+    <ID>LongParameterList:NativeTunPacketBridge.kt$NativeTunPacketBridge$( tunnel: ParcelFileDescriptor, private val mtu: Int, private val gate: NativeTunPolicyGate, private val ready: () -&gt; Boolean, private val startNative: (Int) -&gt; Boolean, private val stopNative: () -&gt; Unit, private val fatal: (IOException) -&gt; Unit, private val onCloseStep: (String) -&gt; Unit = {}, )</ID>
+    <ID>LongParameterList:NtpProtocol.kt$NtpProtocol$(strings: AppStrings, response: ByteArray, length: Int, requestTimestamp: ByteArray, requestTimeMillis: Long, roundTripMillis: Long)</ID>
+    <ID>LongParameterList:Phase6AcceptanceTest.kt$Phase6AcceptanceTest.FakeRootEnv$( val nodes: MutableMap&lt;String, String&gt; = mutableMapOf(), val directories: Map&lt;String, List&lt;String&gt;&gt; = emptyMap(), val ignoredWrites: MutableSet&lt;String&gt; = mutableSetOf(), var codeName: String = "garnet", var model: String = "23122PCD1G", var charging: Boolean = true, var pid: Int? = 4242, )</ID>
+    <ID>LongParameterList:PrivilegedExecutor.kt$PrivilegedExecutor$( @ApplicationContext private val context: Context, private val authorizationStateProvider: AuthorizationStateProvider, private val gameIntegrityGuard: GameIntegrityGuard, private val adbTransport: AdbLocalTransport, private val adbPairing: RemoteInputPairingService, private val rootEngine: RootEngine, private val dispatcherProvider: DispatcherProvider, private val snapshotStore: com.thapp.gamebooster.session.snapshot.SnapshotStore, private val emergencyJournal: com.thapp.gamebooster.session.EmergencyBootRollback, private val compatibility: com.thapp.gamebooster.compat.engine.OperationCompatibilityGate, )</ID>
+    <ID>LongParameterList:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$( private val protectTcp: (Socket) -&gt; Boolean, private val protectUdp: (DatagramSocket) -&gt; Boolean, private val active: () -&gt; Boolean, private val dnsRules: () -&gt; DnsDomainRules, private val allowedDnsServers: () -&gt; Set&lt;InetAddress&gt;, private val allowLoopbackForTests: Boolean, // SOCKS5 UDP ASSOCIATE has no binding to the authenticated TCP peer. // Production uses authenticated UDP-in-TCP (CMD 5) instead. private val permitUnboundUdpAssociate: Boolean, )</ID>
+    <ID>LongParameterList:ProtectedTcpRelay.kt$ProtectedTcpRelay$( private val protectSocket: (Socket) -&gt; Boolean, private val transportReady: () -&gt; Boolean = { false }, private val permitFlow: (TcpPacketCodec.FlowKey) -&gt; Boolean = { false }, private val classifyQos: (TcpPacketCodec.FlowKey) -&gt; FlowQosClass = { FlowQosClass.Denied }, private val limiter: UidBandwidthLimiter? = null, private val offerTunReply: (ByteBuffer, Int) -&gt; Boolean = { _, _ -&gt; false }, private val mtu: Int = TcpPacketCodec.MAX_PACKET_BYTES, private val allowDscpHints: Boolean = false, )</ID>
+    <ID>LongParameterList:ProtectedTcpRelay.kt$ProtectedTcpRelay$( selector: Selector, flows: MutableMap&lt;TcpPacketCodec.FlowKey, Flow&gt;, view: TcpPacketCodec.View, reply: ByteBuffer, empty: ByteBuffer, random: SecureRandom, )</ID>
+    <ID>LongParameterList:ProtectedTcpRelay.kt$ProtectedTcpRelay.Flow$( val id: TcpPacketCodec.FlowKey, val channel: SocketChannel, val selection: SelectionKey, val machine: TcpFlowMachine, val qos: FlowQosClass, val toRemote: ByteBuffer, val fromRemote: ByteBuffer, var lastActivityNanos: Long, )</ID>
+    <ID>LongParameterList:ProtectedUdpRelay.kt$ProtectedUdpRelay$( opened: Selector, flows: MutableMap&lt;UdpPacketCodec.FlowKey, Flow&gt;, view: UdpPacketCodec.View, lookup: UdpPacketCodec.FlowKey, dnsPayload: ByteBuffer, localReply: ByteBuffer, )</ID>
+    <ID>LongParameterList:ProtectedUdpRelay.kt$ProtectedUdpRelay$( private val protectSocket: (DatagramSocket) -&gt; Boolean, private val transportReady: () -&gt; Boolean = { false }, private val permitFlow: (UdpPacketCodec.FlowKey) -&gt; Boolean = { false }, private val classifyQos: (UdpPacketCodec.FlowKey) -&gt; FlowQosClass = { FlowQosClass.Denied }, private val limiter: UidBandwidthLimiter? = null, private val offerTunReply: (ByteBuffer, Int) -&gt; Boolean = { _, _ -&gt; false }, private val dnsGateway: DnsPacketGateway? = null, private val mtu: Int = UdpPacketCodec.MAX_PACKET_BYTES, private val allowDscpHints: Boolean = false, )</ID>
+    <ID>LongParameterList:RewardedAdController.kt$RewardedAdController$( activity: Activity? = foregroundActivityRef?.get(), targetAdUnitId: String = adUnitId, prepareReward: suspend () -&gt; RewardTicket?, onPresentationClosed: suspend () -&gt; Unit, beforePresent: suspend () -&gt; Unit, onUserEarnedReward: suspend () -&gt; Unit, )</ID>
+    <ID>LongParameterList:SessionControls.kt$( state: BoostContract.State, onIntent: (BoostContract.Intent) -&gt; Unit, onGames: () -&gt; Unit, onProfiles: () -&gt; Unit, onPermissions: () -&gt; Unit, onVip: () -&gt; Unit, onOpenAdbWireless: () -&gt; Unit, )</ID>
+    <ID>LongParameterList:SessionCoordinator.kt$SessionCoordinator$(@param:ApplicationContext private val context: Context, private val sessions: GameSessionManager, private val tuning: SessionTuningEngine, private val resources: ResourceEfficiencyEngine, private val recovery: SessionRecovery, private val gameExtras: GameSessionExtras, private val runtime: SessionRuntimeObserver)</ID>
+    <ID>LongParameterList:SessionCoordinator.kt$SessionCoordinator$(expected: Long?, onlyIfIdle: Boolean, allowLegacyDns: Boolean, allowLegacyDnd: Boolean = false, budgetMillis: Long = STOP_BUDGET, after: suspend () -&gt; Unit)</ID>
+    <ID>LongParameterList:SessionRuntimeEvidence.kt$SessionRuntimeEvidence$( generation: Long, channel: AuthorizationMode, link: NativeDiagnosticsLink, telemetryStatus: Int?, cycles: Long?, errors: Long?, capturedAtMillis: Long?, pendingRecovery: Boolean, )</ID>
+    <ID>LongParameterList:SessionTuningEngine.kt$SessionTuningEngine$( @ApplicationContext internal val context: Context, internal val store: TuningJournalStore, internal val dnd: SessionDnd, internal val root: RootEngine, internal val adb: AdbLocalTransport, internal val adbPairing: RemoteInputPairingService, internal val vip: VipManager, internal val profiles: GameProfileRepository, internal val compatibility: com.thapp.gamebooster.compat.engine.OperationCompatibilityGate, )</ID>
+    <ID>LongParameterList:SnapshotManager.kt$SnapshotManager$( @ApplicationContext private val context: Context, private val snapshotStore: SnapshotStore, private val restoreVerifier: RestoreVerifier, private val emergencyBootRollback: EmergencyBootRollback, private val dndEngine: DndEngine, private val dnsEngine: DnsEngine, private val resolutionManager: ResolutionManager, )</ID>
+    <ID>LongParameterList:SystemMonitor.kt$SystemMonitor$( private val gameSurfaceMonitor: GameSurfaceMonitor, private val batteryMonitor: BatteryMonitor, private val memoryReader: MemorySnapshotReader, private val hardwareReader: HardwareTelemetryReader, private val routes: MultipathNetworkAdapter, private val dispatcherProvider: DispatcherProvider, private val resources: ResourceEfficiencyEngine, )</ID>
+    <ID>LongParameterList:TamperGuard.kt$TamperGuard$( @ApplicationContext private val context: Context, private val installerChecker: InstallerChecker, private val signatureVerifier: SignatureVerifier, private val playIntegrityAdapter: PlayIntegrityAdapter, private val hostsVerifier: HostsVerifier, private val trustedClock: TrustedClockNtp, private val instrumentation: ProcessInstrumentationDetector, private val dispatcherProvider: DispatcherProvider, )</ID>
+    <ID>LongParameterList:ToolsViewModel.kt$ToolsViewModel$( private val consentManager: ConsentManager, private val adsManager: AdsManager, private val neverOptimizeList: NeverOptimizeList, private val breakReminderEngine: BreakReminderEngine, private val normalPreferencesStore: NormalPreferencesStore, private val tuning: com.thapp.gamebooster.engines.session.SessionTuningEngine, private val coordinator: com.thapp.gamebooster.session.SessionCoordinator, private val dispatcherProvider: DispatcherProvider, @ApplicationContext private val context: Context, )</ID>
+    <ID>LongParameterList:VipPolicy.kt$VipPolicy$( currentExpiresAtMillis: Long, trustedNowMillis: Long, isClockTrusted: Boolean, isGameSessionActive: Boolean, lastAdGrantedAtMillis: Long = 0L, adsWatchedInWindow: Int = 0, windowDayIndex: Long = 0L, )</ID>
+    <ID>LongParameterList:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$( version: Int, sourceHigh: Long, sourceLow: Long, destinationHigh: Long, destinationLow: Long, sourcePort: Int, destinationPort: Int, protocol: Int, transportReady: Boolean, expectedRevision: Long, )</ID>
+    <ID>LoopWithTooManyJumpStatements:ConnectionOwnerResolver.kt$ConnectionOwnerResolver$while</ID>
+    <ID>LoopWithTooManyJumpStatements:GameSessionService.kt$GameSessionService$while</ID>
+    <ID>LoopWithTooManyJumpStatements:GameSurfaceMonitor.kt$GameSurfaceMonitor$while</ID>
+    <ID>LoopWithTooManyJumpStatements:HostsVerifier.kt$HostsVerifier$for</ID>
+    <ID>LoopWithTooManyJumpStatements:HybridTunPacketReader.kt$HybridTunPacketReader$while</ID>
+    <ID>LoopWithTooManyJumpStatements:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$while</ID>
+    <ID>LoopWithTooManyJumpStatements:LegacyEmergencyRecovery.kt$LegacyEmergencyRecovery$for</ID>
+    <ID>LoopWithTooManyJumpStatements:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$while</ID>
+    <ID>LoopWithTooManyJumpStatements:NativeTunPacketBridge.kt$NativeTunPacketBridge$while</ID>
+    <ID>LoopWithTooManyJumpStatements:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$while</ID>
+    <ID>LoopWithTooManyJumpStatements:ProtectedTcpRelay.kt$ProtectedTcpRelay$while</ID>
+    <ID>LoopWithTooManyJumpStatements:ProtectedUdpRelay.kt$ProtectedUdpRelay$while</ID>
+    <ID>LoopWithTooManyJumpStatements:SensorSanityChecker.kt$SensorSanityChecker$for</ID>
+    <ID>LoopWithTooManyJumpStatements:SessionCpuTuning.kt$for</ID>
+    <ID>LoopWithTooManyJumpStatements:SnapshotManager.kt$SnapshotManager$for</ID>
+    <ID>LoopWithTooManyJumpStatements:ThrottleBudgetPlanner.kt$ThrottleBudgetPlanner$for</ID>
+    <ID>LoopWithTooManyJumpStatements:TunReplyQueue.kt$TunReplyQueue$while</ID>
+    <ID>LoopWithTooManyJumpStatements:TuningTransaction.kt$TuningTransaction$for</ID>
+    <ID>LoopWithTooManyJumpStatements:UsageStatsReader.kt$UsageStatsReader$while</ID>
+    <ID>LoopWithTooManyJumpStatements:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$for</ID>
+    <ID>MagicNumber:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$0.85f</ID>
+    <ID>MagicNumber:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$0.90f</ID>
+    <ID>MagicNumber:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$0.92f</ID>
+    <ID>MagicNumber:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$0.95f</ID>
+    <ID>MagicNumber:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$0.97f</ID>
+    <ID>MagicNumber:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$100</ID>
+    <ID>MagicNumber:AdbConnectionPortSelector.kt$1024</ID>
+    <ID>MagicNumber:AdbConnectionPortSelector.kt$65535</ID>
+    <ID>MagicNumber:AdbEngine.kt$AdbEngine$65535</ID>
+    <ID>MagicNumber:AdbPairingNotificationController.kt$AdbPairingNotificationController$1024</ID>
+    <ID>MagicNumber:AdbPairingNotificationController.kt$AdbPairingNotificationController$65535</ID>
+    <ID>MagicNumber:AdbPairingNotificationService.kt$AdbPairingNotificationService$1024</ID>
+    <ID>MagicNumber:AdbPairingNotificationService.kt$AdbPairingNotificationService$35_000L</ID>
+    <ID>MagicNumber:AdbPairingNotificationService.kt$AdbPairingNotificationService$6</ID>
+    <ID>MagicNumber:AdbPairingNotificationService.kt$AdbPairingNotificationService$65535</ID>
+    <ID>MagicNumber:AdbShellBridgeRegistry.kt$AdbShellBridgeRegistry$30_000L</ID>
+    <ID>MagicNumber:AdbShellConnectionUseCase.kt$AdbShellConnectionUseCase$1024</ID>
+    <ID>MagicNumber:AdbShellConnectionUseCase.kt$AdbShellConnectionUseCase$65535</ID>
+    <ID>MagicNumber:AdbShellHandoffProvider.kt$AdbShellHandoffProvider$2000</ID>
+    <ID>MagicNumber:AdbWirelessScreen.kt$1024</ID>
+    <ID>MagicNumber:AdbWirelessScreen.kt$37</ID>
+    <ID>MagicNumber:AdbWirelessScreen.kt$4</ID>
+    <ID>MagicNumber:AdbWirelessScreen.kt$5</ID>
+    <ID>MagicNumber:AdbWirelessScreen.kt$6</ID>
+    <ID>MagicNumber:AdbWirelessScreen.kt$65535</ID>
+    <ID>MagicNumber:AdbWirelessSetupPanel.kt$5</ID>
+    <ID>MagicNumber:AdbWirelessSetupPanel.kt$6</ID>
+    <ID>MagicNumber:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$1024</ID>
+    <ID>MagicNumber:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$5555</ID>
+    <ID>MagicNumber:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$6</ID>
+    <ID>MagicNumber:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$65535</ID>
+    <ID>MagicNumber:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$8_000L</ID>
+    <ID>MagicNumber:AesReceiptVault.kt$AesReceiptVault$12</ID>
+    <ID>MagicNumber:AesReceiptVault.kt$AesReceiptVault$128</ID>
+    <ID>MagicNumber:AesReceiptVault.kt$AesReceiptVault$16</ID>
+    <ID>MagicNumber:BatteryMonitor.kt$BatteryMonitor$100</ID>
+    <ID>MagicNumber:BatteryMonitor.kt$BatteryMonitor$10f</ID>
+    <ID>MagicNumber:BoostActionCatalog.kt$BoostActionCatalog$3</ID>
+    <ID>MagicNumber:BoostIntentHandling.kt$157</ID>
+    <ID>MagicNumber:BoostIntentHandling.kt$76</ID>
+    <ID>MagicNumber:BoostViewModel.kt$BoostViewModel$1024L</ID>
+    <ID>MagicNumber:BoostViewModel.kt$BoostViewModel$19</ID>
+    <ID>MagicNumber:BoostViewModel.kt$BoostViewModel$5000</ID>
+    <ID>MagicNumber:BoosterDesign.kt$0.85f</ID>
+    <ID>MagicNumber:BoosterDesign.kt$1.45f</ID>
+    <ID>MagicNumber:BreakReminderEngine.kt$BreakReminderEngine$1201</ID>
+    <ID>MagicNumber:BreakReminderEngine.kt$BreakReminderEngine$240</ID>
+    <ID>MagicNumber:BreakReminderEngine.kt$BreakReminderEngine$33</ID>
+    <ID>MagicNumber:BreakReminderEngine.kt$BreakReminderEngine$60_000L</ID>
+    <ID>MagicNumber:BreakReminderSchedule.kt$BreakReminderSchedule$60_000L</ID>
+    <ID>MagicNumber:BreakReminderSettingsCard.kt$240</ID>
+    <ID>MagicNumber:CatalogAvailability.kt$27</ID>
+    <ID>MagicNumber:CompatibilityFormatter.kt$CompatibilityFormatter$1024.0</ID>
+    <ID>MagicNumber:CompatibilityFormatter.kt$CompatibilityFormatter$1024L</ID>
+    <ID>MagicNumber:CompatibilityReportExporter.kt$CompatibilityReportExporter$2048</ID>
+    <ID>MagicNumber:CpuEngine.kt$CpuEngine$1_000_000_000L</ID>
+    <ID>MagicNumber:DiagnosticSharing.kt$1536</ID>
+    <ID>MagicNumber:DiagnosticsCollector.kt$DiagnosticsCollector$1024</ID>
+    <ID>MagicNumber:DiagnosticsCollector.kt$DiagnosticsCollector$1024.0</ID>
+    <ID>MagicNumber:DiagnosticsCollector.kt$DiagnosticsCollector$1024L</ID>
+    <ID>MagicNumber:DiagnosticsViewModel.kt$DiagnosticsViewModel$500L</ID>
+    <ID>MagicNumber:DisplayFrameRateAdapter.kt$DisplayFrameRateAdapter$360f</ID>
+    <ID>MagicNumber:ExecutionChannelManager.kt$ExecutionChannelManager$1024</ID>
+    <ID>MagicNumber:ExecutionChannelManager.kt$ExecutionChannelManager$65535</ID>
+    <ID>MagicNumber:FrameRateMonitor.kt$FrameRateMonitor$1_000_000L</ID>
+    <ID>MagicNumber:FrameRateMonitor.kt$FrameRateMonitor$1_000_000_000.0</ID>
+    <ID>MagicNumber:GameBoostTileService.kt$GameBoostTileService$2004</ID>
+    <ID>MagicNumber:GameCategoryCompat.kt$GameCategoryCompat$26</ID>
+    <ID>MagicNumber:GameFrameSampler.kt$GameFrameSampler$120</ID>
+    <ID>MagicNumber:GameFrameSampler.kt$GameFrameSampler$2000L</ID>
+    <ID>MagicNumber:GameFrameSampler.kt$GameFrameSampler$20_000_000_000L</ID>
+    <ID>MagicNumber:GameFrameSampler.kt$GameFrameSampler$4</ID>
+    <ID>MagicNumber:GameFrameSampler.kt$GameFrameSampler$4000</ID>
+    <ID>MagicNumber:GameFrameSampler.kt$GameFrameSampler$500</ID>
+    <ID>MagicNumber:GameFrameSampler.kt$GameFrameSampler$5_000_000_000L</ID>
+    <ID>MagicNumber:GameManagerStateAdapter.kt$GameManagerStateAdapter$4</ID>
+    <ID>MagicNumber:GameProfile.kt$GameProfile.GameMode.BATTERY$3</ID>
+    <ID>MagicNumber:GameProfileBinaryCodec.kt$GameProfileBinaryCodec$1000</ID>
+    <ID>MagicNumber:GameProfileBinaryCodec.kt$GameProfileBinaryCodec$30f</ID>
+    <ID>MagicNumber:GameProfileBinaryCodec.kt$GameProfileBinaryCodec$360f</ID>
+    <ID>MagicNumber:GameProfileRepository.kt$GameProfileRepository$30f</ID>
+    <ID>MagicNumber:GameProfileRepository.kt$GameProfileRepository$360f</ID>
+    <ID>MagicNumber:GameSessionService.kt$GameSessionService$10_000L</ID>
+    <ID>MagicNumber:GameSessionService.kt$GameSessionService$20</ID>
+    <ID>MagicNumber:GameSessionService.kt$GameSessionService$3000L</ID>
+    <ID>MagicNumber:GameSessionService.kt$GameSessionService.Companion$8000L</ID>
+    <ID>MagicNumber:GameboosterSystemProfiler.kt$GameboosterSystemProfiler$35</ID>
+    <ID>MagicNumber:GameboosterSystemProfiler.kt$GameboosterSystemProfiler.Api35$35</ID>
+    <ID>MagicNumber:GamesScreenParts.kt$.94f</ID>
+    <ID>MagicNumber:GamesScreenParts.kt$128</ID>
+    <ID>MagicNumber:GpuDetector.kt$GpuDetector$8</ID>
+    <ID>MagicNumber:HardwarePropsAdapter.kt$HardwarePropsAdapter$100f</ID>
+    <ID>MagicNumber:HardwarePropsAdapter.kt$HardwarePropsAdapter$250f</ID>
+    <ID>MagicNumber:HostsVerifier.kt$HostsVerifier$3</ID>
+    <ID>MagicNumber:HybridTunPacketReader.kt$HybridTunPacketReader$1280</ID>
+    <ID>MagicNumber:HybridTunPacketReader.kt$HybridTunPacketReader$1500</ID>
+    <ID>MagicNumber:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$128</ID>
+    <ID>MagicNumber:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$1280</ID>
+    <ID>MagicNumber:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$1500</ID>
+    <ID>MagicNumber:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$16</ID>
+    <ID>MagicNumber:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$30</ID>
+    <ID>MagicNumber:HybridVpnServiceAssembler.kt$HybridVpnServiceAssembler$4</ID>
+    <ID>MagicNumber:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$1280</ID>
+    <ID>MagicNumber:HybridVpnSessionRuntime.kt$HybridVpnSessionRuntime$1500</ID>
+    <ID>MagicNumber:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$1280</ID>
+    <ID>MagicNumber:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$1500</ID>
+    <ID>MagicNumber:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$20</ID>
+    <ID>MagicNumber:KernelLockDetector.kt$KernelLockDetector$3000L</ID>
+    <ID>MagicNumber:LegacyEmergencyRecovery.kt$LegacyEmergencyRecovery$1500L</ID>
+    <ID>MagicNumber:LocalProcessReader.kt$LocalProcessReader$25L</ID>
+    <ID>MagicNumber:LocalProcessReader.kt$LocalProcessReader$300L</ID>
+    <ID>MagicNumber:LocalProcessReader.kt$LocalProcessReader$30_000L</ID>
+    <ID>MagicNumber:LocalProcessReader.kt$LocalProcessReader$4096</ID>
+    <ID>MagicNumber:MainActivity.kt$1.4f</ID>
+    <ID>MagicNumber:MemorySnapshot.kt$MemorySnapshot$100</ID>
+    <ID>MagicNumber:MemorySnapshot.kt$MemorySnapshot$100.0</ID>
+    <ID>MagicNumber:NativeTunPacketBridge.kt$NativeTunPacketBridge$1280</ID>
+    <ID>MagicNumber:NativeTunPacketBridge.kt$NativeTunPacketBridge$1500</ID>
+    <ID>MagicNumber:NativeTunPacketPair.kt$NativeTunPacketPair$1024</ID>
+    <ID>MagicNumber:NetworkBackendProbe.kt$NetworkBackendProbe$1500L</ID>
+    <ID>MagicNumber:NetworkDaemonDiagnosticsBridge.kt$NetworkDaemonDiagnosticsBridge$6</ID>
+    <ID>MagicNumber:NetworkModels.kt$10.0</ID>
+    <ID>MagicNumber:NetworkModels.kt$120.0</ID>
+    <ID>MagicNumber:NetworkModels.kt$25.0</ID>
+    <ID>MagicNumber:NetworkModels.kt$35.0</ID>
+    <ID>MagicNumber:NetworkModels.kt$40.0</ID>
+    <ID>MagicNumber:NetworkModels.kt$70.0</ID>
+    <ID>MagicNumber:NormalDeviceControllers.kt$NormalDeviceControllers$100</ID>
+    <ID>MagicNumber:NormalDeviceControllers.kt$NormalDeviceControllers$100.0</ID>
+    <ID>MagicNumber:NormalDeviceControllers.kt$NormalDeviceControllers$128</ID>
+    <ID>MagicNumber:NormalDeviceControllers.kt$NormalDeviceControllers$255</ID>
+    <ID>MagicNumber:NormalDeviceControllers.kt$NormalDeviceControllers$255.0</ID>
+    <ID>MagicNumber:NormalDeviceControllers.kt$NormalDeviceControllers$50</ID>
+    <ID>MagicNumber:NormalPowerActions.kt$NormalPowerActions$100</ID>
+    <ID>MagicNumber:NormalSessionActions.kt$NormalSessionActions$30</ID>
+    <ID>MagicNumber:NormalSessionActions.kt$NormalSessionActions$45</ID>
+    <ID>MagicNumber:NormalSessionActions.kt$NormalSessionActions$60</ID>
+    <ID>MagicNumber:NtpClient.kt$NtpClient$40</ID>
+    <ID>MagicNumber:NtpClient.kt$NtpClient$46</ID>
+    <ID>MagicNumber:NtpClient.kt$NtpClient$47</ID>
+    <ID>MagicNumber:NtpClient.kt$NtpClient$48</ID>
+    <ID>MagicNumber:NtpClient.kt$NtpClient$5</ID>
+    <ID>MagicNumber:NtpClient.kt$NtpClient$512</ID>
+    <ID>MagicNumber:OperationCompatibilityGate.kt$OperationCompatibilityGate$2000</ID>
+    <ID>MagicNumber:OverlayConfigStore.kt$OverlayConfigStore$12f</ID>
+    <ID>MagicNumber:OverlaySampling.kt$15_000L</ID>
+    <ID>MagicNumber:OverlaySampling.kt$3</ID>
+    <ID>MagicNumber:PhysicalUnderlayMtu.kt$PhysicalUnderlayMtu$64</ID>
+    <ID>MagicNumber:PingMeter.kt$PingMeter$1_000_000L</ID>
+    <ID>MagicNumber:PlatformCapabilityDetector.kt$PlatformCapabilityDetector$5000L</ID>
+    <ID>MagicNumber:PlayIntegritySdkBridge.kt$PlayIntegritySdkBridge$30_000L</ID>
+    <ID>MagicNumber:PrivateDnsTarget.kt$PrivateDnsTarget$253</ID>
+    <ID>MagicNumber:PrivateDnsTarget.kt$PrivateDnsTarget$4</ID>
+    <ID>MagicNumber:PrivilegedExecutor.kt$PrivilegedExecutor$10000L</ID>
+    <ID>MagicNumber:PrivilegedExecutor.kt$PrivilegedExecutor$250L</ID>
+    <ID>MagicNumber:ProfilesScreen.kt$120f</ID>
+    <ID>MagicNumber:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$120</ID>
+    <ID>MagicNumber:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$127</ID>
+    <ID>MagicNumber:ProtectedUdpRelay.kt$ProtectedUdpRelay$1280</ID>
+    <ID>MagicNumber:ProtectedUdpRelay.kt$ProtectedUdpRelay$28</ID>
+    <ID>MagicNumber:ProtectedUdpRelay.kt$ProtectedUdpRelay$4</ID>
+    <ID>MagicNumber:ReceiptFileReader.kt$ReceiptFileReader$4096</ID>
+    <ID>MagicNumber:RefreshRateInfo.kt$10f</ID>
+    <ID>MagicNumber:ResolutionManager.kt$ResolutionManager$100.0</ID>
+    <ID>MagicNumber:RewardBackend.kt$RewardBackend$200</ID>
+    <ID>MagicNumber:RewardBackend.kt$RewardBackend$24</ID>
+    <ID>MagicNumber:RewardBackend.kt$RewardBackend$299</ID>
+    <ID>MagicNumber:RewardBackend.kt$RewardBackend$3_600_000L</ID>
+    <ID>MagicNumber:RewardBackend.kt$RewardBackend$60_000L</ID>
+    <ID>MagicNumber:RewardBackend.kt$RewardBackend$72L</ID>
+    <ID>MagicNumber:RewardCredentials.kt$RewardCredentials.Companion$32</ID>
+    <ID>MagicNumber:RewardHttpClient.kt$RewardHttpClient$12</ID>
+    <ID>MagicNumber:RewardHttpClient.kt$RewardHttpClient$20</ID>
+    <ID>MagicNumber:RewardHttpClient.kt$RewardHttpClient$30</ID>
+    <ID>MagicNumber:RewardHttpClient.kt$RewardHttpClient.&lt;no name provided&gt;$16_385</ID>
+    <ID>MagicNumber:RollbackJournalStringCodec.kt$RollbackJournalStringCodec$6</ID>
+    <ID>MagicNumber:RomDetector.kt$RomDetector$100</ID>
+    <ID>MagicNumber:RomDetector.kt$RomDetector$10_000</ID>
+    <ID>MagicNumber:SensorSanityChecker.kt$SensorSanityChecker$0.001f</ID>
+    <ID>MagicNumber:SensorSanityChecker.kt$SensorSanityChecker$0.03f</ID>
+    <ID>MagicNumber:SensorSanityChecker.kt$SensorSanityChecker$0.05f</ID>
+    <ID>MagicNumber:SensorSanityChecker.kt$SensorSanityChecker$0.3f</ID>
+    <ID>MagicNumber:SensorSanityChecker.kt$SensorSanityChecker$1000</ID>
+    <ID>MagicNumber:SessionApplication.kt$26</ID>
+    <ID>MagicNumber:SessionApplication.kt$30_000L</ID>
+    <ID>MagicNumber:SessionApplication.kt$75</ID>
+    <ID>MagicNumber:SessionCpuTuning.kt$0.60</ID>
+    <ID>MagicNumber:SessionCpuTuning.kt$0.85</ID>
+    <ID>MagicNumber:SessionGameTuning.kt$0.5f</ID>
+    <ID>MagicNumber:SessionGameTuning.kt$120</ID>
+    <ID>MagicNumber:SessionGameTuning.kt$30</ID>
+    <ID>MagicNumber:SessionGameTuning.kt$40</ID>
+    <ID>MagicNumber:SessionGameTuning.kt$400</ID>
+    <ID>MagicNumber:SessionGameTuning.kt$45</ID>
+    <ID>MagicNumber:SessionGameTuning.kt$60</ID>
+    <ID>MagicNumber:SessionGameTuning.kt$90</ID>
+    <ID>MagicNumber:SessionGpuTuning.kt$100</ID>
+    <ID>MagicNumber:SessionGpuTuning.kt$144</ID>
+    <ID>MagicNumber:SessionGpuTuning.kt$98</ID>
+    <ID>MagicNumber:SessionGpuTuning.kt$99</ID>
+    <ID>MagicNumber:SessionOperationRouting.kt$120f</ID>
+    <ID>MagicNumber:SessionOperationRouting.kt$3</ID>
+    <ID>MagicNumber:SessionOperationRouting.kt$60.0</ID>
+    <ID>MagicNumber:SessionOperationRouting.kt$60f</ID>
+    <ID>MagicNumber:SessionOperationRouting.kt$90f</ID>
+    <ID>MagicNumber:SessionRecovery.kt$1000L</ID>
+    <ID>MagicNumber:SessionReporting.kt$19</ID>
+    <ID>MagicNumber:SessionSafetyPolicy.kt$SessionSafetyPolicy$100</ID>
+    <ID>MagicNumber:SessionSafetyPolicy.kt$SessionSafetyPolicy$16</ID>
+    <ID>MagicNumber:SessionTransport.kt$2500L</ID>
+    <ID>MagicNumber:SessionTransport.kt$&lt;no name provided&gt;$12</ID>
+    <ID>MagicNumber:SessionTransport.kt$&lt;no name provided&gt;$1500</ID>
+    <ID>MagicNumber:SessionTransport.kt$&lt;no name provided&gt;$250</ID>
+    <ID>MagicNumber:SignatureVerifier.kt$SignatureVerifier$23</ID>
+    <ID>MagicNumber:SnapshotCommandCodec.kt$SnapshotCommandCodec$100_000</ID>
+    <ID>MagicNumber:SnapshotCommandCodec.kt$SnapshotCommandCodec$1_048_576</ID>
+    <ID>MagicNumber:SnapshotUidCodec.kt$SnapshotUidCodec$100_000</ID>
+    <ID>MagicNumber:ThermalEngine.kt$ThermalEngine$10f</ID>
+    <ID>MagicNumber:ThermalEngine.kt$ThermalStatusLevel.CRITICAL$4</ID>
+    <ID>MagicNumber:ThermalEngine.kt$ThermalStatusLevel.EMERGENCY$5</ID>
+    <ID>MagicNumber:ThermalEngine.kt$ThermalStatusLevel.SEVERE$3</ID>
+    <ID>MagicNumber:ThermalEngine.kt$ThermalStatusLevel.SHUTDOWN$6</ID>
+    <ID>MagicNumber:ThermalZoneReader.kt$ThermalZone$1000f</ID>
+    <ID>MagicNumber:ToolsContract.kt$ToolsUiState$240</ID>
+    <ID>MagicNumber:ToolsViewModel.kt$ToolsViewModel$240</ID>
+    <ID>MagicNumber:ToolsViewModel.kt$ToolsViewModel$3</ID>
+    <ID>MagicNumber:ToolsViewModel.kt$ToolsViewModel$8</ID>
+    <ID>MagicNumber:TunReplyQueue.kt$TunReplyQueue$1280</ID>
+    <ID>MagicNumber:TunReplyQueue.kt$TunReplyQueue$1500</ID>
+    <ID>MagicNumber:TuningJournalStore.kt$TuningJournalStore$128</ID>
+    <ID>MagicNumber:TuningTransaction.kt$TuningTransaction$12_000L</ID>
+    <ID>MagicNumber:UnderlayConnectivityMonitor.kt$UnderlayConnectivityMonitor$3</ID>
+    <ID>MagicNumber:UsageStatsReader.kt$UsageStatsReader$5000L</ID>
+    <ID>MagicNumber:VipManager.kt$VipManager$1000L</ID>
+    <ID>MagicNumber:VipManager.kt$VipManager$128</ID>
+    <ID>MagicNumber:VipManager.kt$VipManager$24L</ID>
+    <ID>MagicNumber:VipManager.kt$VipManager$3600L</ID>
+    <ID>MagicNumber:VipManager.kt$VipManager$365L</ID>
+    <ID>MagicNumber:VipManager.kt$VipManager$999L</ID>
+    <ID>MagicNumber:VipPolicy.kt$VipPolicy$1000L</ID>
+    <ID>MagicNumber:VipPolicy.kt$VipPolicy$999L</ID>
+    <ID>MagicNumber:VipRewardConfirmation.kt$1000L</ID>
+    <ID>MagicNumber:VipRewardConfirmation.kt$12000L</ID>
+    <ID>MagicNumber:VipRewardConfirmation.kt$2000L</ID>
+    <ID>MagicNumber:VipRewardConfirmation.kt$4000L</ID>
+    <ID>MagicNumber:VipRewardConfirmation.kt$8000L</ID>
+    <ID>MagicNumber:VipViewModel.kt$VipViewModel$1000L</ID>
+    <ID>MagicNumber:VpnHybridPanels.kt$1024</ID>
+    <ID>MagicNumber:VpnHybridPanels.kt$50</ID>
+    <ID>MagicNumber:VpnHybridPanels.kt$80</ID>
+    <ID>MagicNumber:VpnViewModel.kt$VpnViewModel$1_000L</ID>
+    <ID>MagicNumber:VpnViewModel.kt$VpnViewModel$65536</ID>
+    <ID>MagicNumber:WirelessDebugGuide.kt$WirelessDebugGuide$3</ID>
+    <ID>MagicNumber:WirelessDebugGuide.kt$WirelessDebugGuide$4</ID>
+    <ID>MaxLineLength:AdbWirelessScreen.kt$"Gamebooster no puede generar ese código ni activar este ajuste sin intervención del sistema."</ID>
+    <ID>MaxLineLength:CatalogNormalActions.kt$CatalogNormalActions$R.string.actions_message_session_protection_was_evaluated_check_the_recovery_rep_12</ID>
+    <ID>MaxLineLength:CatalogNormalActions.kt$CatalogNormalActions$context.getString(R.string.actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32, next)</ID>
+    <ID>MaxLineLength:CatalogNormalActions.kt$CatalogNormalActions$val saved = com.thapp.gamebooster.engines.recording.RecordingGuard.KNOWN_RECORDER_PACKAGES.map { whitelist.updateAndVerify(it, true) }.all { it }</ID>
+    <ID>MaxLineLength:GameFrameSampler.kt$GameFrameSampler$.</ID>
+    <ID>MaxLineLength:GameSessionManager.kt$GameSessionManager$@Synchronized</ID>
+    <ID>MaxLineLength:NetworkBackendProbe.kt$NetworkBackendProbe$privateDnsActive = if (Build.VERSION.SDK_INT &gt;= Build.VERSION_CODES.P) links?.isPrivateDnsActive else null</ID>
+    <ID>MaxLineLength:NtpProtocol.kt$NtpProtocol$require</ID>
+    <ID>MaxLineLength:OperationCompatibilityGate.kt$OperationCompatibilityGate.Companion$OperationId.GOBERNADOR_CPU_A_SCHEDUTIL_BALANCE_TERMICO to OperationId.GOBERNADOR_CPU_A_PERFORMANCE_EN_TODOS_LOS_CLUSTERES</ID>
+    <ID>MaxLineLength:OverlayRenderer.kt$OverlayRenderer$ceil(rows * (text.fontMetrics.descent - text.fontMetrics.ascent) * LINE_HEIGHT_FACTOR + config.paddingDp * density * 2).toInt()</ID>
+    <ID>MaxLineLength:OverlayRenderer.kt$OverlayRenderer$val sample = snapshot.networkProbe?.takeIf { snapshot.capturedAtMillis - it.sampledAtMillis in 0..MAX_NETWORK_SAMPLE_AGE_MS }</ID>
+    <ID>MaxLineLength:RollbackJournalStringCodec.kt$RollbackJournalStringCodec$out.append(if (i + SECOND_INDEX &lt; bytes.size) ALPHABET[((b and FOUR_BIT_MASK) shl 2) or (c ushr SIX_BIT_SHIFT)] else '=')</ID>
+    <ID>MaxLineLength:RootSessionController.kt$RootSessionController$value ?: if (operation == OperationId.GOBERNADOR_CPU_A_SCHEDUTIL_BALANCE_TERMICO) "schedutil" else "performance"</ID>
+    <ID>MaxLineLength:RootSessionController.kt$RootSessionController.&lt;no name provided&gt;$if</ID>
+    <ID>MaxLineLength:SessionGpuTuning.kt$val verified = aliases.distinct().filter { TuningSpec.validKey("$it/governor") &amp;&amp; GpuNodeIdentity.isVerifiedAdreno(it) }</ID>
+    <ID>MaxLineLength:SessionRecovery.kt$channel</ID>
+    <ID>MaxLineLength:VpnViewModel.kt$VpnViewModel$"EXPERIMENTAL, no certificada: una app, máximo 3 minutos. Puedes detenerla cuando quieras."</ID>
+    <ID>NestedBlockDepth:ConnectionOwnerResolver.kt$ConnectionOwnerResolver$private fun resolveLegacyProcNet(flow: NetFlowKey): Int?</ID>
+    <ID>NestedBlockDepth:GameSessionExtras.kt$GameSessionExtras$suspend fun prepareForGame(gamePackage: String): List&lt;String&gt;</ID>
+    <ID>NestedBlockDepth:GameSessionExtras.kt$GameSessionExtras$suspend fun restore()</ID>
+    <ID>NestedBlockDepth:HybridTunPacketReader.kt$HybridTunPacketReader$private fun readLoop()</ID>
+    <ID>NestedBlockDepth:LegacyEmergencyRecovery.kt$LegacyEmergencyRecovery$suspend fun restore(allowLegacySettings: Boolean, activeSnapshotId: String?): String</ID>
+    <ID>NestedBlockDepth:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun runSink( inputDescriptor: ParcelFileDescriptor, outputDescriptor: ParcelFileDescriptor, myGeneration: Int, )</ID>
+    <ID>NestedBlockDepth:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun drainDownloads()</ID>
+    <ID>NestedBlockDepth:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun drainUploads()</ID>
+    <ID>NestedBlockDepth:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun readFromTun()</ID>
+    <ID>NestedBlockDepth:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun readNativeReplies()</ID>
+    <ID>NestedBlockDepth:ProfileAtomicFileStore.kt$ProfileAtomicFileStore$private fun replaceSafely(temporary: File, parent: File)</ID>
+    <ID>NestedBlockDepth:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun udpAssociate( client: Socket, input: DataInputStream, output: DataOutputStream, requestedAddress: InetAddress, requestedPort: Int, )</ID>
+    <ID>NestedBlockDepth:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun udpForwardOverTcp( client: Socket, input: DataInputStream, output: DataOutputStream, requestedAddress: InetAddress, requestedPort: Int, )</ID>
+    <ID>NestedBlockDepth:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun runSelector(openedSelector: Selector)</ID>
+    <ID>NestedBlockDepth:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun eventLoop(opened: Selector)</ID>
+    <ID>NestedBlockDepth:TunReplyQueue.kt$TunReplyQueue$private fun writeLoop()</ID>
+    <ID>NestedBlockDepth:TuningTransaction.kt$TuningTransaction$suspend fun restore(boot: Int, keys: Set&lt;String&gt;? = null): TuningOutcome</ID>
+    <ID>ReturnCount:AdaptiveDecisionEngine.kt$AdaptiveDecisionEngine$fun decide(inputs: AdaptiveInputs, nowMillis: Long): AdaptiveDecision</ID>
+    <ID>ReturnCount:AdbPairingNotificationService.kt$AdbPairingNotificationService$override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int</ID>
+    <ID>ReturnCount:AdbShellBridgeRegistry.kt$AdbShellBridgeRegistry$@Synchronized fun register(callerUid: Int, token: String?, generation: Long, binder: IBinder?): Boolean</ID>
+    <ID>ReturnCount:AdbShellConnectionUseCase.kt$AdbShellConnectionUseCase$suspend operator fun invoke(port: Int): AdbShellConnectionResult</ID>
+    <ID>ReturnCount:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator$private fun restoreAndShutdownLocked(): Boolean</ID>
+    <ID>ReturnCount:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$private suspend fun discoverOwnConnectionPort(): Int?</ID>
+    <ID>ReturnCount:AdsManager.kt$AdsManager$suspend fun watchAdAndGrantVip( temporarilyPausePrivateDnsIfNeeded: Boolean = false, activity: Activity? = null, customAdUnitId: String = activeAdUnitId, ): ClaimVipFromAdResult</ID>
+    <ID>ReturnCount:BoostActionDispatcher.kt$BoostActionDispatcher$suspend fun dispatch(actionNumber: Int, targetPackage: String, value: String? = null, manualConfirmed: Boolean = false): OperationReport</ID>
+    <ID>ReturnCount:BoostViewModel.kt$BoostViewModel$override fun onIntent(intent: BoostContract.Intent)</ID>
+    <ID>ReturnCount:CatalogNormalActions.kt$CatalogNormalActions$private suspend fun overlay(number: Int, value: String): OperationReport</ID>
+    <ID>ReturnCount:CatalogNormalActions.kt$CatalogNormalActions$suspend fun execute(number: Int, pkg: String, value: String? = null): OperationReport</ID>
+    <ID>ReturnCount:ConnectionOwnerResolver.kt$ConnectionOwnerResolver$private fun resolveLegacyProcNet(flow: NetFlowKey): Int?</ID>
+    <ID>ReturnCount:DndEngine.kt$DndEngine$private suspend fun changeFilter( manager: NotificationManager, requestedFilter: Int, onVerified: (Int) -&gt; DndResult, ): DndResult</ID>
+    <ID>ReturnCount:DndEngine.kt$DndEngine$suspend fun enable(mode: DndMode): DndResult</ID>
+    <ID>ReturnCount:DndEngine.kt$DndEngine$suspend fun enableIfUnchanged( mode: DndMode, expectedPrevious: Int, ): DndResult</ID>
+    <ID>ReturnCount:DndPolicyAdapter.kt$DndPolicyAdapter$fun setWithUserGrantedPolicyAccess(filter: Int): Boolean</ID>
+    <ID>ReturnCount:DnsEngine.kt$DnsEngine$fun plan( targetMode: PrivateDnsMode, targetSpecifier: String?, ): PrivateDnsApplyResult</ID>
+    <ID>ReturnCount:DnsEngine.kt$DnsEngine$fun readState(): PrivateDnsState</ID>
+    <ID>ReturnCount:DnsEngine.kt$DnsEngine$suspend fun restoreState(runner: ShellRunner?, mode: PrivateDnsMode, specifier: String?): Boolean</ID>
+    <ID>ReturnCount:DnsPacketGateway.kt$DnsPacketGateway$fun query( resolverFlow: UdpPacketCodec.FlowKey, packet: ByteBuffer, payloadStart: Int, payloadBytes: Int, localReply: ByteBuffer, ): QueryDecision</ID>
+    <ID>ReturnCount:FrameRateMonitor.kt$FrameRateMonitor$fun snapshot(): FrameRateSnapshot?</ID>
+    <ID>ReturnCount:GameProfileRepository.kt$GameProfileRepository$@Synchronized fun saveProfile(profile: GameProfile): ProfileSaveResult</ID>
+    <ID>ReturnCount:GpuDetector.kt$GpuDetector$private fun queryOpenGlRenderer(): String?</ID>
+    <ID>ReturnCount:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$@Synchronized fun start(): Boolean</ID>
+    <ID>ReturnCount:HybridVpnTransportCoordinator.kt$HybridVpnTransportCoordinator$fun offerTunPacket(packet: ByteBuffer, length: Int): Boolean</ID>
+    <ID>ReturnCount:InstalledGamesRepository.kt$InstalledGamesRepository$fun findVisibleGame( packageName: String, ): InstalledGame?</ID>
+    <ID>ReturnCount:IntegrityCacheStorage.kt$IntegrityCacheStorage$suspend fun readValidCache( nowMillis: Long, ttlMillis: Long = DEFAULT_CACHE_TTL_MILLIS, ): AppTamperReport?</ID>
+    <ID>ReturnCount:LegacyEmergencyRecovery.kt$LegacyEmergencyRecovery$suspend fun restore(allowLegacySettings: Boolean, activeSnapshotId: String?): String</ID>
+    <ID>ReturnCount:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int</ID>
+    <ID>ReturnCount:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun startDebugTest(intent: Intent): Int</ID>
+    <ID>ReturnCount:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun startHybridTunnel( debugExperimentPackage: String? = null, debugNativeRequested: Boolean = false, debugNativeMixedRequested: Boolean = false, debugDisposableLabRequested: Boolean = false, ): Int</ID>
+    <ID>ReturnCount:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$private fun startTunnel( blockedPackages: Set&lt;String&gt;, debugMode: Boolean = false, )</ID>
+    <ID>ReturnCount:NativeTunPacketBridge.kt$NativeTunPacketBridge$@Synchronized fun start(): Boolean</ID>
+    <ID>ReturnCount:NeoDevice.kt$OemBackgroundGuide$fun open(context: Context, brand: OemBrand): Boolean</ID>
+    <ID>ReturnCount:NetworkDaemonDiagnosticsBridge.kt$NetworkDaemonDiagnosticsBridge$suspend fun readOnlySnapshot(): NetDaemonObservation</ID>
+    <ID>ReturnCount:NeverOptimizeList.kt$NeverOptimizeList$fun isExempt(packageName: String): Boolean</ID>
+    <ID>ReturnCount:NormalPowerActions.kt$NormalPowerActions$fun evaluateBatteryCrisis(batteryLevelPercent: Int? = null): OperationReport</ID>
+    <ID>ReturnCount:OverlayWindows.kt$internal fun OverlayService.startOverlay()</ID>
+    <ID>ReturnCount:PhysicalUnderlayMtu.kt$PhysicalUnderlayMtu$fun read(properties: LinkProperties): Int?</ID>
+    <ID>ReturnCount:PingMeter.kt$PingMeter$private fun singleAttempt( host: String, port: Int?, timeoutMillis: Int, ): PingSample</ID>
+    <ID>ReturnCount:PrivilegedExecutor.kt$PrivilegedExecutor$override suspend fun restore(command: String, timeoutMillis: Long): ShellOutput</ID>
+    <ID>ReturnCount:ProfilesIntentHandling.kt$internal fun ProfilesViewModel.handleIntent(intent: ProfilesContract.Intent)</ID>
+    <ID>ReturnCount:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun authenticate(input: DataInputStream, output: DataOutputStream): Boolean</ID>
+    <ID>ReturnCount:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun decodeUdp(data: ByteArray, length: Int): UdpMessage?</ID>
+    <ID>ReturnCount:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun handlePeer(client: Socket)</ID>
+    <ID>ReturnCount:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun processLocalDns( listener: DatagramSocket, peer: InetSocketAddress, message: UdpMessage, ): Boolean</ID>
+    <ID>ReturnCount:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway$private fun readAddress(input: DataInputStream): InetAddress?</ID>
+    <ID>ReturnCount:ProtectedTcpRelay.kt$ProtectedTcpRelay$fun offerTunPacket(buffer: ByteBuffer, length: Int): Boolean</ID>
+    <ID>ReturnCount:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun createFlow( selector: Selector, flows: MutableMap&lt;TcpPacketCodec.FlowKey, Flow&gt;, packet: TcpPacketCodec.View, id: TcpPacketCodec.FlowKey, random: SecureRandom, )</ID>
+    <ID>ReturnCount:ProtectedTcpRelay.kt$ProtectedTcpRelay$private fun readFromRemote( flow: Flow, reply: ByteBuffer, empty: ByteBuffer, )</ID>
+    <ID>ReturnCount:ProtectedUdpRelay.kt$ProtectedUdpRelay$fun offerTunPacket(packet: ByteBuffer, length: Int): Boolean</ID>
+    <ID>ReturnCount:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun createFlow( opened: Selector, flows: MutableMap&lt;UdpPacketCodec.FlowKey, Flow&gt;, lookup: UdpPacketCodec.FlowKey, ): Flow?</ID>
+    <ID>ReturnCount:ResolutionManager.kt$ResolutionManager$fun planExplicit(current: WmSizeState, target: Resolution): ResolutionPlanResult</ID>
+    <ID>ReturnCount:RomDetector.kt$RomDetector$fun detectRomName(): String</ID>
+    <ID>ReturnCount:RootSessionController.kt$RootSessionController.&lt;no name provided&gt;$override suspend fun listDirectories(parentPath: String, prefix: String): List&lt;String&gt;</ID>
+    <ID>ReturnCount:SdkInitializationQueue.kt$SdkInitializationQueue$fun join(onComplete: (Boolean) -&gt; Unit): Boolean</ID>
+    <ID>ReturnCount:SessionCpuTuning.kt$internal suspend fun SessionTuningEngine.cpuFrequencyCap(): TuningOutcome</ID>
+    <ID>ReturnCount:SessionCpuTuning.kt$internal suspend fun SessionTuningEngine.cpuGovernor(targetGovernor: String): TuningOutcome</ID>
+    <ID>ReturnCount:SessionGameTuning.kt$internal suspend fun SessionTuningEngine.gameMode(pkg: String, mode: Int): TuningOutcome</ID>
+    <ID>ReturnCount:SessionGameTuning.kt$internal suspend fun SessionTuningEngine.intervention( pkg: String, scale: String?, fps: Int?, desiredMode: Int? = null, clearFps: Boolean = false, ): TuningOutcome</ID>
+    <ID>ReturnCount:SessionProfiles.kt$internal suspend fun SessionTuningEngine.applySavedProfile(pkg: String, force: Boolean = false): List&lt;OperationReport&gt;</ID>
+    <ID>ReturnCount:SessionRuntimeEvidence.kt$SessionRuntimeEvidence$@Synchronized fun began(generation: Long): Boolean</ID>
+    <ID>ReturnCount:SessionTransport.kt$&lt;no name provided&gt;$private suspend fun writeTyped(command: SystemCommand, key: String, value: String): Boolean</ID>
+    <ID>ReturnCount:SignatureVerifier.kt$SignatureVerifier$private fun extractSignatureBytes(packageInfo: PackageInfo): Pair&lt;Boolean, ByteArray&gt;?</ID>
+    <ID>ReturnCount:SnapshotPreferencesStore.kt$SnapshotPreferencesStore$suspend fun load(): SystemSnapshot?</ID>
+    <ID>ReturnCount:SocDetector.kt$SocDetector$fun detectSocName(): String?</ID>
+    <ID>ReturnCount:ThermalEngine.kt$ThermalEngine$private fun assess( status: ThermalStatusLevel?, headroom: Float?, forecast: Float?, sanity: SensorSanityReport, ): Pair&lt;ThermalAssessment, String&gt;</ID>
+    <ID>ReturnCount:ThermalHeadroomReader.kt$ThermalHeadroomReader$@Synchronized fun read(forecastSeconds: Int = 0): ThermalHeadroomReading</ID>
+    <ID>ReturnCount:ThermalZoneReader.kt$ThermalZoneReader$private suspend fun readZone( runner: ShellRunner, zoneId: Int, ): ThermalZone?</ID>
+    <ID>ReturnCount:ThermalZoneReader.kt$ThermalZoneReader$suspend fun readZones(runner: ShellRunner?): ThermalZoneReport</ID>
+    <ID>ReturnCount:ThrottleBudgetPlanner.kt$ThrottleBudgetPlanner$fun installBudgets( candidate: Candidate, exactEstablishedAllowlist: Set&lt;String&gt;, readiness: VpnTransportReadiness, limiter: UidBandwidthLimiter, ): Boolean</ID>
+    <ID>ReturnCount:TunReplyQueue.kt$TunReplyQueue$fun offer( packet: ByteBuffer, length: Int, lowPriority: Boolean = false, onWritten: ((Boolean) -&gt; Unit)? = null, ): Boolean</ID>
+    <ID>ReturnCount:TuningTransaction.kt$TuningTransaction$suspend fun apply(changes: List&lt;Pair&lt;String, String&gt;&gt;, boot: Int): TuningOutcome</ID>
+    <ID>ReturnCount:TuningTransaction.kt$TuningTransaction$suspend fun restore(boot: Int, keys: Set&lt;String&gt;? = null): TuningOutcome</ID>
+    <ID>ReturnCount:UmpSdkBridge.kt$UmpSdkBridge$suspend fun showPrivacyOptions(activity: Activity?): PrivacyConsentStatus</ID>
+    <ID>ReturnCount:UnderlayConnectivityMonitor.kt$UnderlayConnectivityMonitor$fun start(): Boolean</ID>
+    <ID>ReturnCount:UnderlayConnectivityMonitor.kt$UnderlayConnectivityMonitor$private fun addCandidate(network: Network): Candidate?</ID>
+    <ID>ReturnCount:UsageStatsReader.kt$UsageStatsReader$@Synchronized fun readForegroundPackage( nowMillis: Long = System.currentTimeMillis(), lookbackMillis: Long = DEFAULT_LOOKBACK_MILLIS, ): ForegroundAppResult</ID>
+    <ID>ReturnCount:VipManager.kt$VipManager$suspend fun preflightCheckBeforeAd(): VipGrantEvaluation</ID>
+    <ID>ReturnCount:VipPolicy.kt$VipPolicy$fun evaluateGrant( currentExpiresAtMillis: Long, trustedNowMillis: Long, isClockTrusted: Boolean, isGameSessionActive: Boolean, lastAdGrantedAtMillis: Long = 0L, adsWatchedInWindow: Int = 0, windowDayIndex: Long = 0L, ): VipGrantEvaluation</ID>
+    <ID>ReturnCount:VisibleActivityTracker.kt$VisibleActivityTracker$fun foreground(): Pair&lt;String, Long&gt;?</ID>
+    <ID>ReturnCount:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$@Synchronized fun installHybridVerified( scope: Scope, actualVpnAllowedPackages: Set&lt;String&gt;, fullTransportReady: Boolean, limiter: UidBandwidthLimiter, ): Boolean</ID>
+    <ID>ReturnCount:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$private fun authorize( version: Int, sourceHigh: Long, sourceLow: Long, destinationHigh: Long, destinationLow: Long, sourcePort: Int, destinationPort: Int, protocol: Int, transportReady: Boolean, expectedRevision: Long, ): FlowQosClass</ID>
+    <ID>ReturnCount:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier$private suspend fun prepareScope( includeThrottle: Boolean, includeBlock: Boolean, singleDebugPackage: String? = null, exactDebugPackages: Set&lt;String&gt;? = null, ): Scope?</ID>
+    <ID>ReturnCount:VpnViewModel.kt$VpnViewModel$private fun requestHybridVpn()</ID>
+    <ID>ReturnCount:VpnViewModel.kt$VpnViewModel$private fun startDebugVpn()</ID>
+    <ID>ReturnCount:VpnViewModel.kt$VpnViewModel$private fun toggleVpn(enable: Boolean)</ID>
+    <ID>ReturnCount:WifiLowLatencyAdapter.kt$WifiLowLatencyAdapter$@Synchronized fun acquireForForegroundSession(): Boolean</ID>
+    <ID>SpreadOperator:CompatModule.kt$CompatModule$(id, *args)</ID>
+    <ID>SpreadOperator:SessionTuningEngine.kt$SessionTuningEngine$(id, *args)</ID>
+    <ID>SwallowedException:AdbPairingNotificationService.kt$AdbPairingNotificationService$cancelled: CancellationException</ID>
+    <ID>SwallowedException:AdbPairingNotificationService.kt$AdbPairingNotificationService$timeout: TimeoutCancellationException</ID>
+    <ID>SwallowedException:AdbShellConnectionUseCase.kt$AdbShellConnectionUseCase$denied: SecurityException</ID>
+    <ID>SwallowedException:DndEngine.kt$DndEngine$securityException: SecurityException</ID>
+    <ID>SwallowedException:GameProfileRepository.kt$GameProfileRepository$error: Exception</ID>
+    <ID>SwallowedException:RewardBackend.kt$RewardBackend$error: IllegalArgumentException</ID>
+    <ID>SwallowedException:RewardBackend.kt$RewardBackend$error: org.json.JSONException</ID>
+    <ID>SwallowedException:TemporaryDnsForAds.kt$TemporaryDnsForAds$missing: java.io.FileNotFoundException</ID>
+    <ID>SwallowedException:ToolsViewModel.kt$ToolsViewModel$exception: Exception</ID>
+    <ID>ThrowsCount:GameSessionExtras.kt$GameSessionExtras$suspend fun prepareForGame(gamePackage: String): List&lt;String&gt;</ID>
+    <ID>ThrowsCount:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun drainDownloads()</ID>
+    <ID>ThrowsCount:NativeTunPacketBridge.kt$NativeTunPacketBridge$private fun writeToNative( data: ByteArray, n: Int, ticket: NativeTunPolicyGate.Ticket? = null, )</ID>
+    <ID>ThrowsCount:ProfileAtomicFileStore.kt$ProfileAtomicFileStore$private fun replaceSafely(temporary: File, parent: File)</ID>
+    <ID>ThrowsCount:ProtectedUdpRelay.kt$ProtectedUdpRelay$private fun readReplies( flow: Flow, inbound: ByteBuffer, reply: ByteBuffer, )</ID>
+    <ID>ThrowsCount:SessionRecovery.kt$SessionRecovery$suspend fun restore(allowLegacyDns: Boolean = false, allowLegacyDnd: Boolean = false): String</ID>
+    <ID>ThrowsCount:SessionRuntimeObserver.kt$SessionRuntimeObserver$suspend fun inspect(generation: Long)</ID>
+    <ID>TooGenericExceptionCaught:AdbPairingNotificationService.kt$AdbPairingNotificationService$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:AdbShellConnectionUseCase.kt$AdbShellConnectionUseCase$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:AdbWirelessSetupViewModel.kt$AdbWirelessSetupViewModel$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:AdsManager.kt$AdsManager$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:BoostIntentHandling.kt$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:BoostViewModel.kt$BoostViewModel$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:BootCompletedReceiver.kt$BootCompletedReceiver$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:BreakReminderEngine.kt$BreakReminderEngine$exception: Exception</ID>
+    <ID>TooGenericExceptionCaught:DiagnosticsViewModel.kt$DiagnosticsViewModel$throwable: Throwable</ID>
+    <ID>TooGenericExceptionCaught:DndEngine.kt$DndEngine$throwable: Throwable</ID>
+    <ID>TooGenericExceptionCaught:GameBoosterApp.kt$GameBoosterApp$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:GameFrameSampler.kt$GameFrameSampler$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:GameProfileRepository.kt$GameProfileRepository$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:GameSessionExtras.kt$GameSessionExtras$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:GameSessionService.kt$GameSessionService$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:GamesViewModel.kt$GamesViewModel$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:GpuDetector.kt$GpuDetector$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:HybridTunPacketReader.kt$HybridTunPacketReader$error: RuntimeException</ID>
+    <ID>TooGenericExceptionCaught:LegacyEmergencyRecovery.kt$LegacyEmergencyRecovery$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:LocalProcessReader.kt$LocalProcessReader$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$error: RuntimeException</ID>
+    <ID>TooGenericExceptionCaught:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$error: Throwable</ID>
+    <ID>TooGenericExceptionCaught:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService.Companion$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:MasterDaemonDiagnosticsViewModel.kt$MasterDaemonDiagnosticsViewModel$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:NativeTunPacketBridge.kt$NativeTunPacketBridge$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:NativeTunPacketBridge.kt$NativeTunPacketBridge$error: Throwable</ID>
+    <ID>TooGenericExceptionCaught:NativeTunPacketPair.kt$NativeTunPacketPair$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:OverlaySampling.kt$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:PingMeter.kt$PingMeter$throwable: Throwable</ID>
+    <ID>TooGenericExceptionCaught:PrivilegedExecutor.kt$PrivilegedExecutor$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:ProfilesIntentHandling.kt$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:RecoveryPlan.kt$RecoveryPlan$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:RewardBackend.kt$RewardBackend$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:RewardHttpClient.kt$RewardHttpClient.&lt;no name provided&gt;$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:RewardReceiptCache.kt$RewardReceiptCache$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:RootAuthorizationViewModel.kt$RootAuthorizationViewModel$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:SafeTestMode.kt$SafeTestMode$exception: Exception</ID>
+    <ID>TooGenericExceptionCaught:SessionApplication.kt$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:SessionCoordinator.kt$SessionCoordinator$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:SessionCoordinator.kt$SessionCoordinator$recoveryError: Exception</ID>
+    <ID>TooGenericExceptionCaught:SessionRecovery.kt$SessionRecovery$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:SessionRecovery.kt$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:TemporaryDnsForAds.kt$TemporaryDnsForAds$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:ThermalHeadroomReader.kt$ThermalHeadroomReader$throwable: Throwable</ID>
+    <ID>TooGenericExceptionCaught:ToolsViewModel.kt$ToolsViewModel$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:ToolsViewModel.kt$ToolsViewModel$exception: Exception</ID>
+    <ID>TooGenericExceptionCaught:TunReplyQueue.kt$TunReplyQueue$error: Throwable</ID>
+    <ID>TooGenericExceptionCaught:TuningJournalStore.kt$TuningJournalStore$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:TuningTransaction.kt$TuningTransaction$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:TuningTransaction.kt$TuningTransaction$failure: Exception</ID>
+    <ID>TooGenericExceptionCaught:UsageStatsReader.kt$UsageStatsReader$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:VerifiedUnderlaySocketBinder.kt$VerifiedUnderlaySocketBinder$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:VipManager.kt$VipManager$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:VipViewModel.kt$VipViewModel$error: Exception</ID>
+    <ID>TooGenericExceptionCaught:VpnViewModel.kt$VpnViewModel$error: Exception</ID>
+    <ID>TooManyFunctions:AdbPairingNotificationController.kt$AdbPairingNotificationController</ID>
+    <ID>TooManyFunctions:AdbTunnelOrchestrator.kt$AdbTunnelOrchestrator</ID>
+    <ID>TooManyFunctions:AppNetPolicyRepository.kt$AppNetPolicyRepository</ID>
+    <ID>TooManyFunctions:BoosterDesign.kt$com.thapp.gamebooster.ui.design.BoosterDesign.kt</ID>
+    <ID>TooManyFunctions:CompatibilityFormatter.kt$CompatibilityFormatter</ID>
+    <ID>TooManyFunctions:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService : VpnService</ID>
+    <ID>TooManyFunctions:LoopbackVpnFirewallService.kt$LoopbackVpnFirewallService$Companion</ID>
+    <ID>TooManyFunctions:NativeTunPacketBridge.kt$NativeTunPacketBridge : Closeable</ID>
+    <ID>TooManyFunctions:NetBlockerVpnService.kt$NetBlockerVpnService$Companion</ID>
+    <ID>TooManyFunctions:NormalPreferencesStore.kt$NormalPreferencesStore</ID>
+    <ID>TooManyFunctions:ProtectedLocalSocks5Gateway.kt$ProtectedLocalSocks5Gateway : Closeable</ID>
+    <ID>TooManyFunctions:ProtectedTcpRelay.kt$ProtectedTcpRelay : Closeable</ID>
+    <ID>TooManyFunctions:ProtectedUdpRelay.kt$ProtectedUdpRelay : Closeable</ID>
+    <ID>TooManyFunctions:SessionTuningEngine.kt$SessionTuningEngine</ID>
+    <ID>TooManyFunctions:VipManager.kt$VipManager</ID>
+    <ID>TooManyFunctions:VpnForwardingPolicyVerifier.kt$VpnForwardingPolicyVerifier</ID>
+    <ID>TooManyFunctions:VpnViewModel.kt$VpnViewModel : MviViewModel</ID>
+    <ID>UnusedParameter:GameSessionManager.kt$GameSessionManager$endReason: String = strings.get(R.string.remaining_message_game_in_background_63)</ID>
+    <ID>UnusedParameter:GameSessionManager.kt$GameSessionManager$endReason: String = strings.get(R.string.remaining_message_session_ended_64)</ID>
+    <ID>UnusedParameter:GameSessionManager.kt$GameSessionManager$nowMillis: Long = System.currentTimeMillis()</ID>
+    <ID>UnusedParameter:NormalActionsEngine.kt$NormalActionsEngine$targetPackage: String</ID>
+  </CurrentIssues>
+</SmellBaseline>

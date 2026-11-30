@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Debug laboratory only; never merged into Release. -->
+    <permission
+        android:name="com.thapp.gamebooster.permission.READ_VPN_PROBE_RESULTS"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.thapp.gamebooster.permission.READ_VPN_PROBE_RESULTS" />
+    <queries>
+        <provider android:authorities="com.thapp.gamebooster.vpnprobe.results;com.thapp.gamebooster.vpnprobe.laballow.results;com.thapp.gamebooster.vpnprobe.labblock.results" />
+    </queries>
+</manifest>

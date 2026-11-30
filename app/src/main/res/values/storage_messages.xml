@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">Could not save the revocation.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Could not save the preference.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Could not save the local revocation.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Could not save the local preference.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Could not save the reward identity.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">Could not save the pending state.</string>
+    <string name="storage_message_state_restored_from_the_24_hour_integrity_cache_47" formatted="false">State restored from the 24-hour integrity cache.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: local read and write. The advertised effect is unverified.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Previous effective state was not checked by this operation</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Preference saved locally. The advertised function and gameplay improvement are unconfirmed.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">Could not verify the local preference. Effective change is unconfirmed.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">Could not confirm the local preference write.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">The saved preference matches the requested value</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Readback mismatch</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Grant Do Not Disturb access on the Permissions screen.</string>
+    <string name="storage_message_older_emergency_records_await_confirmation_in_settings_72" formatted="false">Older emergency records await confirmation in Settings. External changes are preserved.</string>
+    <string name="storage_message_record_1_s_is_still_linked_to_the_pending_snapshot_73">Record %1$s is still linked to the pending snapshot.</string>
+    <string name="storage_message_an_emergency_record_outside_the_supported_catalog_was_r_74" formatted="false">An emergency record outside the supported catalog was retained.</string>
+    <string name="storage_message_emergency_recovery_pending_authorized_restoration_could_75" formatted="false">Emergency recovery pending: authorized restoration could not run.</string>
+    <string name="storage_message_emergency_recovery_pending_the_resulting_value_could_no_76" formatted="false">Emergency recovery pending: the resulting value could not be verified.</string>
+    <string name="storage_message_emergency_record_restored_and_verified_77" formatted="false">Emergency record restored and verified.</string>
+    <string name="storage_message_emergency_recovery_pending_1_s_the_record_was_retained_78">Emergency recovery pending: %1$s. The record was retained.</string>
+    <string name="storage_message_do_not_disturb_restored_80" formatted="false">Do Not Disturb restored.</string>
+    <string name="storage_message_do_not_disturb_expected_1_s_found_2_s_81">Do Not Disturb: expected %1$s, found %2$s.</string>
+    <string name="storage_message_private_dns_restored_1_s_82">Private DNS restored (%1$s).</string>
+    <string name="storage_message_private_dns_expected_1_s_found_2_s_83">Private DNS: expected %1$s, found %2$s.</string>
+    <string name="storage_message_resolution_unverified_an_authorized_read_channel_is_req_84" formatted="false">Resolution unverified. An authorized read channel is required.</string>
+    <string name="storage_message_resolution_restored_1_s_85">Resolution restored (%1$s).</string>
+    <string name="storage_message_resolution_override_expected_1_s_found_2_s_86">Resolution override: expected %1$s, found %2$s.</string>
+    <string name="storage_message_snapshot_1_s_87">Snapshot %1$s</string>
+    <string name="storage_message_there_was_no_snapshot_pending_restoration_88" formatted="false">There was no snapshot pending restoration.</string>
+    <string name="storage_message_do_not_disturb_already_matches_the_recorded_value_89" formatted="false">Do Not Disturb already matches the recorded value.</string>
+    <string name="storage_message_legacy_do_not_disturb_recovery_requires_confirmation_in_90" formatted="false">Legacy Do Not Disturb recovery requires confirmation in Settings before replacing a possible external change.</string>
+    <string name="storage_message_commands_pending_an_authorized_channel_is_required_91" formatted="false">Commands pending: an authorized channel is required.</string>
+    <string name="storage_message_legacy_dns_recovery_awaits_confirmation_in_settings_93" formatted="false">Legacy DNS recovery awaits confirmation in Settings.</string>
+    <string name="storage_message_recovery_retained_the_format_is_outside_the_supported_c_94" formatted="false">Recovery retained. The format is outside the supported command catalog.</string>
+    <string name="storage_message_recovery_failed_the_snapshot_was_retained_95" formatted="false">Recovery failed. The snapshot was retained.</string>
+    <string name="storage_message_readback_mismatch_the_effective_state_is_unconfirmed_96" formatted="false">Readback mismatch. The effective state is unconfirmed.</string>
+    <string name="storage_message_legacy_dns_pending_confirm_recovery_in_settings_or_rest_97" formatted="false">Legacy DNS pending. Confirm recovery in Settings or restore the saved DNS manually to avoid overwriting external changes.</string>
+    <string name="storage_message_the_hosts_file_is_unreadable_in_user_space_no_local_blo_101" formatted="false">The hosts file is unreadable in user space. No local block was detected.</string>
+    <string name="storage_message_the_hosts_file_blocks_ad_domains_1_s_103">"The hosts file blocks ad domains (%1$s). "</string>
+    <string name="storage_message_restore_the_original_hosts_file_to_claim_vip_rewards_104" formatted="false">Restore the original hosts file to claim VIP rewards.</string>
+    <string name="storage_message_hosts_file_verified_no_ad_domains_are_blocked_105" formatted="false">Hosts file verified. No ad domains are blocked.</string>
+    <string name="storage_message_skipped_during_this_check_118" formatted="false">Skipped during this check.</string>
+    <string name="storage_message_clock_discrepancy_detected_more_than_5_minutes_from_ntp_119" formatted="false">Clock discrepancy detected (more than 5 minutes from NTP).</string>
+    <string name="storage_message_the_ntp_clock_has_not_synced_yet_connect_to_the_interne_120" formatted="false">The NTP clock has not synced yet. Connect to the internet to validate VIP.</string>
+    <string name="storage_message_a_debugger_or_instrumentation_is_attached_to_the_proces_121" formatted="false">A debugger or instrumentation is attached to the process.</string>
+    <string name="storage_message_app_integrity_verified_original_apk_clean_hosts_file_an_122" formatted="false">App integrity verified: original APK, clean hosts file and trusted NTP time.</string>
+</resources>

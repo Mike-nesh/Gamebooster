@@ -1,0 +1,9 @@
+<resources>
+    <string name="emergency_missing_command">Registro legado sin comando. Se conserva para recuperación.</string>
+    <string name="emergency_legacy_change">Cambio legado</string>
+    <string name="preset_unknown">Preset desconocido</string>
+    <string name="outcome_not_executed">Sin ejecutar</string>
+    <string name="outcome_applied">Aplicado</string>
+    <string name="outcome_partial">Aplicado parcialmente</string>
+    <string name="outcome_failed">Falló</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">Hybrid TCP/UDP VPN</string>
+    <string name="vpn_hybrid_launch_pending">The relay, DNS gateway and per-app THROTTLE are connected in code. Activation remains locked until protocol coverage and real Android device tests are approved. BLOCK remains available.</string>
+    <string name="vpn_hybrid_launch_ready">Hybrid transport passed the configured validation gates. Start it only after Android VPN consent; switching modes requires stopping the previous tunnel.</string>
+    <string name="vpn_hybrid_launch_action">Start verified hybrid VPN</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Live connections: %1$d TCP · %2$d UDP · %3$d limited UIDs</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d cache hits · %2$d blocked domains</string>
+    <string name="vpn_hybrid_stats_shaping">Measured socket bytes with quotas: ↑ %1$d · ↓ %2$d</string>
+</resources>

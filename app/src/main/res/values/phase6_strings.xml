@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase6_root_action_title">Root feature #%1$d</string>
+    <string name="phase6_reason_confirm_warning">Confirm the experimental warning before applying a Root setting.</string>
+    <string name="phase6_reason_node_incompatible">Not supported on this device: the kernel does not expose the verified node.</string>
+</resources>

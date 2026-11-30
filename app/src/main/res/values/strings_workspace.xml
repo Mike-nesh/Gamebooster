@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="workspace_preferences">Monitoring and preferences</string>
+  <string name="workspace_preferences_hint">Configure the floating monitor, break reminders and privacy.</string>
+  <string name="workspace_monitoring">Monitoring</string>
+  <string name="workspace_monitoring_hint">Measurements, overlays and diagnostics for your current session.</string>
+  <string name="workspace_restore_scope">This ends the session and restores all recorded settings. Individual restoration is not available yet. Changes that cannot be restored remain pending.</string>
+  <string name="workspace_run">Run</string>
+  <string name="vpn_eyebrow">Network control</string>
+  <string name="vpn_title">App internet firewall</string>
+  <string name="vpn_subtitle">Block internet access for selected apps using a local VPN. Only one VPN can be active at a time.</string>
+  <string name="vpn_active_badge">VPN active</string>
+  <string name="vpn_inactive_badge">VPN inactive</string>
+  <string name="vpn_notification_body">Blocked apps: %1$d</string>
+  <string name="vpn_turn_off">Turn off VPN</string>
+  <string name="vpn_search_apps">Search apps</string>
+  <string name="vpn_user_apps_tab">User apps (%1$d)</string>
+  <string name="vpn_system_apps_tab">System apps (%1$d)</string>
+  <string name="vpn_block_all_visible">Block visible apps</string>
+  <string name="vpn_allow_all_visible">Allow visible apps</string>
+  <string name="vpn_select_apps_first">Select at least one app to block before activating the VPN.</string>
+  <string name="switch_state_on">ON</string>
+  <string name="switch_state_off">OFF</string>
+</resources>

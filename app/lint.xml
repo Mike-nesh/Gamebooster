@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Keep the launcher shape check visible as a warning; the legacy PNGs were
+         re-cut with a transparent silhouette so it should not fire anymore. -->
+    <issue id="IconLauncherShape" severity="warning" />
+    <!-- Android Gradle Plugin version updates -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+    <!-- OkHttp 5 changes the published module layout (okhttp-jvm), requires okio
+         3.18.1 and makes Response.body non-null. The ADB TLS identity path and the
+         reward HTTP client are device-validated on 4.12.0, so the major upgrade is
+         deferred until instrumentation can re-certify it. Ignore ONLY the version
+         advice for this artifact; every other GradleDependency finding stays an error. -->
+    <issue id="GradleDependency">
+        <ignore regexp=".*com[.]squareup[.]okhttp3:okhttp(-tls)? than 4[.]12[.]0.*" />
+    </issue>
+    <!-- Android Studio's IDE detector uses this id for the same advice. -->
+    <issue id="NewerVersionAvailable">
+        <ignore regexp=".*com[.]squareup[.]okhttp3:okhttp(-tls)? than 4[.]12[.]0.*" />
+    </issue>
+</lint>

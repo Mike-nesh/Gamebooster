@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase6_root_action_title">Función Root #%1$d</string>
+    <string name="phase6_reason_confirm_warning">Confirma la advertencia experimental antes de aplicar un ajuste Root.</string>
+    <string name="phase6_reason_node_incompatible">No compatible con este dispositivo: el kernel no expone el nodo verificado.</string>
+</resources>

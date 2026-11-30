@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="workspace_preferences">Monitoreo y preferencias</string>
+  <string name="workspace_preferences_hint">Configura el monitor flotante, los recordatorios y la privacidad.</string>
+  <string name="workspace_monitoring">Monitoreo</string>
+  <string name="workspace_monitoring_hint">Mediciones, overlays y diagnósticos de tu sesión actual.</string>
+  <string name="workspace_restore_scope">Se finalizará la sesión y se restaurarán todos los ajustes registrados. La restauración individual aún no está disponible. Los cambios que no puedan restaurarse quedarán pendientes.</string>
+  <string name="workspace_run">Ejecutar</string>
+  <string name="vpn_eyebrow">Control de red</string>
+  <string name="vpn_title">Cortafuegos de aplicaciones</string>
+  <string name="vpn_subtitle">Bloquea internet para aplicaciones seleccionadas mediante una VPN local. Solo puede haber una VPN activa.</string>
+  <string name="vpn_active_badge">VPN activa</string>
+  <string name="vpn_inactive_badge">VPN inactiva</string>
+  <string name="vpn_notification_body">Aplicaciones bloqueadas: %1$d</string>
+  <string name="vpn_turn_off">Desactivar VPN</string>
+  <string name="vpn_search_apps">Buscar aplicaciones</string>
+  <string name="vpn_user_apps_tab">Aplicaciones de usuario (%1$d)</string>
+  <string name="vpn_system_apps_tab">Aplicaciones del sistema (%1$d)</string>
+  <string name="vpn_block_all_visible">Bloquear aplicaciones visibles</string>
+  <string name="vpn_allow_all_visible">Permitir aplicaciones visibles</string>
+  <string name="vpn_select_apps_first">Selecciona al menos una aplicación antes de activar la VPN.</string>
+  <string name="switch_state_on">ACTIVO</string>
+  <string name="switch_state_off">INACTIVO</string>
+</resources>
