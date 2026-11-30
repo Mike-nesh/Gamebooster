@@ -18,7 +18,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4.0.4
       - uses: gradle/actions/setup-gradle@v4
       - name: Install pinned Android toolchain
         # compileSdk = 37 + compileSdkMinor = 1 resolves platform android-37.1.
@@ -59,7 +59,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4.0.4
       - uses: gradle/actions/setup-gradle@v4
       - run: sdkmanager --install "platforms;android-37.1" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
       - name: Build app and instrumentation APK
