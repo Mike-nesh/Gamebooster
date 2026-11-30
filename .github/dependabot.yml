@@ -8,6 +8,10 @@ updates:
       time: "15:00"
       timezone: America/El_Salvador
     open-pull-requests-limit: 5
+    ignore:
+      - dependency-name: "com.squareup.okhttp3:okhttp*"
+        update-types:
+          - version-update:semver-major
     groups:
       gradle-minor-and-patch:
         patterns:
