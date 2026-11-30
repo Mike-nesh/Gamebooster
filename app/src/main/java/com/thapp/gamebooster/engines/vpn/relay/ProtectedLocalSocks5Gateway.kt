@@ -264,8 +264,8 @@ internal class ProtectedLocalSocks5Gateway private constructor(
         remote.connect(InetSocketAddress(address, port), CONNECT_TIMEOUT)
         client.soTimeout = IO_TIMEOUT
         remote.soTimeout = IO_TIMEOUT
-        reply(output, 0)
         tcpAccepted.incrementAndGet()
+        reply(output, 0)
         return true
     }
 
