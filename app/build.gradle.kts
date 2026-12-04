@@ -200,7 +200,7 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
 
     if (crashlyticsEnabled) {
-        implementation(platform("com.google.firebase:firebase-bom:34.4.0"))
+        implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
         implementation("com.google.firebase:firebase-crashlytics")
         implementation("com.google.firebase:firebase-crashlytics-ndk")
     }
