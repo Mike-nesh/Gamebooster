@@ -41,7 +41,7 @@ dependencies {
     implementation(libs.conscrypt.android)
     // X.509 generation for an AndroidKeyStore-encrypted portable TLS fallback.
     implementation(libs.okhttp.tls)
-    implementation("com.squareup.okio:okio:3.17.0")
+    implementation("com.squareup.okio:okio:3.18.2")
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)
 }
